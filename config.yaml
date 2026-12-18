@@ -1,0 +1,13 @@
+# Map the client's column names to the report's fields.
+# Leave `columns` empty to let the tool auto-detect them.
+title: "Reporte de Ventas 2026"
+currency_format: '"S/ "#,##0.00'
+date_format: null          # null = auto (handles mixed formats)
+columns:
+  order_id: "N° Pedido"
+  date: "Fecha"
+  region: "Zona"
+  seller: "Vendedor"
+  product: "Producto"
+  units: "Cantidad"
+  unit_price: "Precio Unit."

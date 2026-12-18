@@ -1,0 +1,1521 @@
+﻿N° Pedido,Fecha,Zona,Vendedor,Producto,Cantidad,Precio Unit.
+PED-00001,2026-01-13,Sur,Ana Torres,Laptop,11,$ 890.91
+PED-00002,2026-02-14,Norte,LUIS QUISPE,Audífonos,9,$ 71.43
+PED-00003,2026-04-12,Oeste,María Rojas,Audífonos,1,$ 73.62
+PED-00004,2026-12-24,Este,María Rojas,Monitor,2,$ 192.90
+PED-00005,2026-07-03,Este,Rosa Mamani,Laptop,2,$ 930.43
+PED-00006,2026-02-10,Este,Ana Torres,Mouse,11,$ 23.64
+PED-00007,2026-02-10,Norte  ,María Rojas,Teclado,3,$ 43.83
+PED-00008,2026-12-10,Norte,Luis Quispe,Monitor,3,$ 208.41
+PED-00009,2026-11-24,Sur  ,Ana Torres,Teclado,4,$ 47.90
+PED-00010,2026-07-25,Sur  ,Carlos Huamán,Teclado,7,$ 48.46
+PED-00011,2026-03-15,Sur  ,Carlos Huamán,Mouse,10,$ 24.50
+PED-00012,2026-03-12,Norte,Luis Quispe,Monitor,11,$ 195.72
+PED-00013,11/02/2026,Oeste  ,Rosa Mamani,Mouse,1,$ 25.90
+PED-00014,2026-12-16,Este  ,Carlos Huamán,Laptop,3,$ 842.13
+PED-00015,2026-09-14,Norte  ,Rosa Mamani,Teclado,10,$ 42.29
+PED-00016,2026-03-24,Norte  ,Ana Torres,Teclado,6,$ 48.41
+PED-00017,05/03/2026,Norte,Ana Torres,Teclado,9,$ 47.39
+PED-00018,2026-12-04,Sur  ,Rosa Mamani,Monitor,7,$ 229.50
+PED-00019,2026-12-20,Este  ,María Rojas,Audífonos,8,$ 75.59
+PED-00020,2026-03-03,Norte  ,ROSA MAMANI,Mouse,4,$ 25.44
+PED-00021,2026-02-06,Norte,ANA TORRES,Laptop,6,$ 777.05
+PED-00022,2026-05-23,Sur,Rosa Mamani,Monitor,10,$ 208.85
+PED-00023,2026-07-28,Norte  ,Carlos Huamán,Mouse,8,$ 26.82
+PED-00024,2026-12-11,Norte,María Rojas,Laptop,2,$ 807.27
+PED-00025,2026-10-02,Oeste,Luis Quispe,Monitor,2,$ 207.61
+PED-00026,02/20/2026,Norte,Luis Quispe,Audífonos,3,$ 68.69
+PED-00027,2026-04-20,Norte,Carlos Huamán,Mouse,5,$ 27.13
+PED-00028,2026-05-27,Oeste,Luis Quispe,Mouse,1,$ 25.40
+PED-00029,2026-02-01,Norte,Rosa Mamani,Audífonos,9,$ 65.20
+PED-00030,2026-02-11,Norte,Luis Quispe,Audífonos,7,$ 64.68
+PED-00031,2026-05-07,Norte,Rosa Mamani,Audífonos,10,$ 70.32
+PED-00032,2026-04-15,Este,Luis Quispe,Teclado,11,$ 46.31
+PED-00033,2026-06-11,Norte,Rosa Mamani,Mouse,2,$ 22.87
+PED-00034,2026-09-17,Este,María Rojas,Monitor,5,$ 195.63
+PED-00035,2026-12-27,Norte  ,Ana Torres,Audífonos,3,$ 66.70
+PED-00036,2026-10-11,Este,Luis Quispe,Laptop,11,$ 872.82
+PED-00037,2026-09-16,Norte,María Rojas,Teclado,1,$ 40.53
+PED-00038,2026-11-23,Sur  ,Carlos Huamán,Monitor,9,$ 189.41
+PED-00039,2026-12-20,Norte  ,Luis Quispe,Laptop,7,$ 786.67
+PED-00040,2026-07-06,Norte  ,Luis Quispe,Teclado,11,$ 41.43
+PED-00041,2026-07-28,Sur,Luis Quispe,Audífonos,7,$ 63.35
+PED-00042,2026-07-30,Sur  ,Ana Torres,Teclado,7,$ 48.35
+PED-00043,2026-04-24,Oeste  ,Luis Quispe,Mouse,4,$ 22.62
+PED-00044,2026-07-24,Norte  ,Rosa Mamani,Monitor,7,$ 217.54
+PED-00045,2026-06-19,Norte  ,María Rojas,Audífonos,1,$ 64.52
+PED-00046,2026-06-26,Este  ,Rosa Mamani,Mouse,2,$ 24.43
+PED-00047,2026-04-08,Oeste,Rosa Mamani,Audífonos,11,$ 73.07
+PED-00048,2026-07-06,Este  ,Ana Torres,Monitor,12,$ 226.80
+PED-00049,2026-06-08,Este  ,Rosa Mamani,Audífonos,3,$ 65.69
+PED-00050,2026-12-13,Sur  ,Ana Torres,Mouse,5,$ 23.93
+PED-00051,2026-10-24,Este  ,Luis Quispe,Mouse,9,$ 24.87
+PED-00052,12/04/2026,Este,Luis Quispe,Monitor,11,$ 202.04
+PED-00053,03/17/2026,Sur  ,Ana Torres,Monitor,8,$ 206.41
+PED-00054,2026-04-10,Oeste  ,Luis Quispe,Audífonos,11,$ 72.63
+PED-00055,2026-08-06,Oeste,Ana Torres,Laptop,8,$ 787.67
+PED-00056,2026-12-08,Este  ,Rosa Mamani,Mouse,7,$ 26.65
+PED-00057,2026-08-17,Oeste  ,Luis Quispe,Audífonos,11,$ 66.88
+PED-00058,2026-09-06,Este  ,MARÍA ROJAS,Audífonos,4,$ 66.80
+PED-00059,10/04/2026,Sur,Luis Quispe,Teclado,12,$ 42.43
+PED-00060,2026-07-28,Oeste  ,CARLOS HUAMÁN,Mouse,7,$ 27.02
+PED-00061,12/23/2026,Oeste  ,MARÍA ROJAS,Audífonos,5,$ 73.55
+PED-00062,2026-10-03,Sur  ,Carlos Huamán,Mouse,8,$ 22.65
+PED-00063,2026-12-09,Oeste,Luis Quispe,Teclado,10,$ 45.31
+PED-00064,2026-10-31,Norte,Luis Quispe,Mouse,8,$ 23.41
+PED-00065,2026-07-14,Oeste  ,Carlos Huamán,Teclado,5,$ 47.27
+PED-00066,2026-05-10,Oeste,Ana Torres,Mouse,6,$ 23.62
+PED-00067,11/30/2026,Norte,Ana Torres,Laptop,10,$ 790.90
+PED-00068,2026-08-31,Sur  ,María Rojas,Monitor,3,$ 214.45
+PED-00069,2026-03-25,Norte,Rosa Mamani,Laptop,11,$ 919.36
+PED-00070,2026-07-23,Sur,Luis Quispe,Mouse,2,$ 25.99
+PED-00071,2026-12-17,Norte,Carlos Huamán,Teclado,11,$ 43.84
+PED-00072,2026-11-28,Oeste  ,María Rojas,Audífonos,11,$ 75.48
+PED-00073,2026-12-29,Sur  ,Rosa Mamani,Mouse,8,$ 24.82
+PED-00074,2026-05-18,Sur,Carlos Huamán,Audífonos,4,$ 73.51
+PED-00075,2026-11-09,Este,María Rojas,Audífonos,3,$ 69.83
+PED-00076,2026-05-13,Este,Luis Quispe,Teclado,2,$ 42.67
+PED-00077,2026-09-08,Sur  ,Carlos Huamán,Mouse,8,$ 26.46
+PED-00078,2026-05-31,Sur  ,María Rojas,Laptop,8,$ 859.09
+PED-00079,2026-08-06,Este  ,María Rojas,Teclado,5,$ 42.76
+PED-00080,2026-04-09,Sur,Carlos Huamán,Laptop,5,$ 888.18
+PED-00081,2026-11-02,Norte,María Rojas,Audífonos,3,$ 67.23
+PED-00082,2026-03-06,Norte  ,Luis Quispe,Audífonos,11,$ 75.16
+PED-00083,2026-02-22,Este  ,María Rojas,Mouse,3,$ 27.33
+PED-00084,2026-09-02,Norte  ,Rosa Mamani,Teclado,11,$ 46.68
+PED-00085,2026-03-18,Este,Ana Torres,Monitor,9,$ 221.11
+PED-00086,2026-11-02,Sur  ,Carlos Huamán,Audífonos,5,$ 75.04
+PED-00087,2026-06-06,Norte,Luis Quispe,Mouse,11,$ 23.56
+PED-00088,2026-03-22,Norte,CARLOS HUAMÁN,Laptop,12,$ 865.95
+PED-00089,2026-01-17,Este  ,LUIS QUISPE,Teclado,5,$ 47.59
+PED-00090,2026-12-05,Sur  ,Luis Quispe,Audífonos,11,$ 65.09
+PED-00091,03/14/2026,Sur  ,Rosa Mamani,Teclado,5,$ 44.45
+PED-00092,2026-12-19,Oeste  ,Carlos Huamán,Mouse,8,$ 22.90
+PED-00093,2026-08-10,Este,ROSA MAMANI,Laptop,10,$ 926.63
+PED-00094,10/23/2026,Sur  ,Carlos Huamán,Teclado,5,$ 42.13
+PED-00095,2026-08-12,Oeste,Carlos Huamán,Audífonos,6,$ 67.49
+PED-00096,2026-03-24,Oeste  ,Carlos Huamán,Laptop,9,$ 771.24
+PED-00097,2026-06-11,Norte  ,Ana Torres,Laptop,11,$ 912.79
+PED-00098,07/31/2026,Este  ,Ana Torres,Mouse,4,$ 23.84
+PED-00099,2026-05-28,Oeste,ROSA MAMANI,Monitor,4,$ 218.81
+PED-00100,10/10/2026,Oeste,Ana Torres,Teclado,8,$ 49.02
+PED-00101,2026-09-13,Este  ,Carlos Huamán,Monitor,8,$ 199.24
+PED-00102,2026-03-16,Sur,Carlos Huamán,Audífonos,6,$ 76.08
+PED-00103,2026-05-17,Este  ,Rosa Mamani,Audífonos,11,$ 69.85
+PED-00104,2026-08-17,Este  ,Rosa Mamani,Monitor,7,$ 208.12
+PED-00105,2026-04-07,Sur  ,Carlos Huamán,Teclado,1,$ 43.36
+PED-00106,2026-12-28,Oeste  ,Luis Quispe,Mouse,8,$ 27.32
+PED-00107,2026-09-15,Este,Carlos Huamán,Monitor,2,$ 211.09
+PED-00108,2026-01-08,Oeste,MARÍA ROJAS,Mouse,6,$ 25.62
+PED-00109,11/29/2026,Este  ,Carlos Huamán,Mouse,9,$ 22.68
+PED-00110,2026-05-01,Este,Carlos Huamán,Laptop,2,$ 894.26
+PED-00111,2026-08-16,Este,ANA TORRES,Laptop,5,$ 825.94
+PED-00112,2026-03-16,Oeste,Ana Torres,Mouse,10,$ 26.85
+PED-00113,2026-12-16,Sur,María Rojas,Audífonos,8,$ 66.57
+PED-00114,2026-08-27,Sur,María Rojas,Laptop,10,$ 815.86
+PED-00115,2026-12-20,Este,Carlos Huamán,Mouse,2,$ 23.69
+PED-00116,2026-07-03,Este,Carlos Huamán,Audífonos,5,$ 63.11
+PED-00117,2026-11-07,Este,María Rojas,Laptop,4,$ 873.23
+PED-00118,2026-05-09,Sur,Ana Torres,Audífonos,5,$ 74.04
+PED-00119,2026-10-24,Sur,María Rojas,Laptop,12,$ 835.64
+PED-00120,2026-03-09,Este  ,María Rojas,Monitor,8,$ 229.63
+PED-00121,2026-06-23,Oeste,Luis Quispe,Teclado,11,$ 47.02
+PED-00122,2026-10-13,Oeste,Ana Torres,Mouse,8,$ 24.34
+PED-00123,2026-10-27,Este,Carlos Huamán,Teclado,1,$ 46.08
+PED-00124,2026-06-17,Sur,Carlos Huamán,Audífonos,12,$ 67.23
+PED-00125,2026-03-01,Norte  ,Ana Torres,Mouse,2,$ 23.67
+PED-00126,2026-03-11,Este  ,Luis Quispe,Audífonos,7,$ 72.17
+PED-00127,2026-11-12,Este,Luis Quispe,Mouse,8,$ 24.72
+PED-00128,07/05/2026,Este  ,MARÍA ROJAS,Monitor,4,$ 229.66
+PED-00129,2026-02-16,Norte,Luis Quispe,Mouse,3,$ 26.43
+PED-00130,2026-02-05,Sur,Luis Quispe,Monitor,6,$ 221.52
+PED-00131,2026-01-02,Sur,Luis Quispe,Audífonos,2,$ 72.25
+PED-00132,03/09/2026,Sur  ,MARÍA ROJAS,Laptop,1,$ 786.55
+PED-00133,2026-09-27,Norte  ,María Rojas,Mouse,9,$ 25.47
+PED-00134,2026-09-15,Norte  ,Ana Torres,Mouse,1,$ 27.49
+PED-00135,2026-08-07,Oeste  ,ANA TORRES,Mouse,6,$ 25.54
+PED-00136,2026-03-06,Este  ,Rosa Mamani,Laptop,5,$ 842.13
+PED-00137,08/09/2026,Norte,Luis Quispe,Audífonos,7,$ 67.75
+PED-00138,2026-07-24,Norte  ,María Rojas,Mouse,6,$ 27.27
+PED-00139,02/04/2026,Norte,María Rojas,Mouse,3,$ 25.28
+PED-00140,2026-10-15,Norte  ,Carlos Huamán,Audífonos,12,$ 63.72
+PED-00141,2026-11-04,Norte,Carlos Huamán,Teclado,4,$ 48.13
+PED-00142,2026-10-12,Este,Rosa Mamani,Teclado,10,$ 46.02
+PED-00143,2026-01-14,Este,María Rojas,Audífonos,6,$ 67.91
+PED-00144,2026-03-15,Oeste,Ana Torres,Monitor,2,$ 220.34
+PED-00145,2026-07-12,Este,María Rojas,Monitor,10,$ 214.04
+PED-00146,2026-03-21,Norte,Carlos Huamán,Laptop,8,$ 868.20
+PED-00147,2026-05-20,Norte  ,María Rojas,Mouse,11,$ 25.89
+PED-00148,2026-09-27,Norte,Rosa Mamani,Mouse,1,$ 22.54
+PED-00149,2026-04-19,Este  ,Ana Torres,Teclado,8,$ 47.22
+PED-00150,2026-03-08,Sur  ,ANA TORRES,Monitor,7,$ 189.79
+PED-00151,2026-06-10,Oeste  ,Carlos Huamán,Laptop,1,$ 929.25
+PED-00152,2026-11-13,Este,Ana Torres,Monitor,4,$ 207.30
+PED-00153,09/26/2026,Este  ,Luis Quispe,Mouse,2,$ 25.05
+PED-00154,2026-09-29,Este  ,Luis Quispe,Laptop,4,$ 782.48
+PED-00155,2026-04-12,Sur,Carlos Huamán,Teclado,8,$ 47.29
+PED-00156,2026-08-18,Este  ,Ana Torres,Audífonos,8,$ 69.19
+PED-00157,2026-05-21,Este,Carlos Huamán,Teclado,1,$ 41.01
+PED-00158,2026-02-09,Norte  ,Rosa Mamani,Teclado,12,$ 48.56
+PED-00159,2026-10-20,Este  ,Ana Torres,Mouse,8,$ 23.02
+PED-00160,2026-02-13,Sur,Carlos Huamán,Teclado,8,$ 45.22
+PED-00161,2026-03-23,Este  ,María Rojas,Audífonos,11,$ 71.37
+PED-00162,2026-02-03,Oeste  ,Rosa Mamani,Teclado,3,$ 43.50
+PED-00163,2026-12-06,Este  ,Carlos Huamán,Audífonos,3,$ 71.33
+PED-00164,2026-06-08,Este,Rosa Mamani,Laptop,2,$ 874.82
+PED-00165,2026-09-18,Este  ,Luis Quispe,Mouse,6,$ 27.24
+PED-00166,2026-04-09,Sur,ANA TORRES,Mouse,9,$ 26.35
+PED-00167,2026-01-20,Sur  ,Luis Quispe,Audífonos,12,$ 73.80
+PED-00168,08/13/2026,Este,Rosa Mamani,Monitor,5,$ 220.60
+PED-00169,2026-04-30,Este  ,Luis Quispe,Mouse,6,$ 25.89
+PED-00170,2026-08-14,Este  ,Carlos Huamán,Audífonos,3,$ 74.44
+PED-00171,2026-03-12,Norte  ,Rosa Mamani,Audífonos,2,$ 72.96
+PED-00172,2026-03-05,Sur  ,Rosa Mamani,Audífonos,3,$ 74.63
+PED-00173,2026-04-24,Este,Carlos Huamán,Laptop,9,$ 828.57
+PED-00174,2026-02-11,Norte  ,María Rojas,Mouse,3,$ 23.19
+PED-00175,2026-08-30,Sur  ,Ana Torres,Teclado,2,$ 40.67
+PED-00176,2026-03-18,Oeste,Luis Quispe,Monitor,5,$ 194.12
+PED-00177,2026-08-03,Oeste,Carlos Huamán,Monitor,10,$ 211.51
+PED-00178,2026-10-22,Sur  ,Rosa Mamani,Audífonos,6,$ 66.37
+PED-00179,2026-04-06,Norte  ,ROSA MAMANI,Mouse,9,$ 25.04
+PED-00180,10/11/2026,Oeste,María Rojas,Audífonos,5,$ 73.46
+PED-00181,2026-02-04,Norte  ,María Rojas,Teclado,9,$ 43.55
+PED-00182,-3,Oeste,Ana Torres,Monitor,12,$ 221.60
+PED-00183,2026-01-19,Norte,María Rojas,Mouse,5,$ 25.08
+PED-00184,2026-08-31,Sur  ,Ana Torres,Audífonos,11,$ 67.65
+PED-00185,2026-07-08,Oeste  ,Carlos Huamán,Laptop,6,$ 930.53
+PED-00186,2026-12-21,Este,Ana Torres,Mouse,7,$ 25.51
+PED-00187,2026-10-07,Norte,María Rojas,Monitor,5,$ 207.73
+PED-00188,2026-03-27,Este  ,MARÍA ROJAS,Mouse,10,$ 27.49
+PED-00189,2026-11-24,Norte,Carlos Huamán,Teclado,6,$ 45.12
+PED-00190,2026-01-16,Oeste,Luis Quispe,Monitor,11,$ 204.39
+PED-00191,10/18/2026,Sur  ,María Rojas,Mouse,8,$ 26.32
+PED-00192,2026-03-12,Oeste  ,Luis Quispe,Audífonos,2,$ 63.36
+PED-00193,2026-09-13,Norte  ,Carlos Huamán,Monitor,4,$ 230.85
+PED-00194,2026-12-22,Oeste,Ana Torres,Teclado,8,$ 42.05
+PED-00195,2026-02-14,Este  ,Rosa Mamani,Mouse,9,$ 23.95
+PED-00196,2026-03-22,Sur  ,Ana Torres,Teclado,4,$ 47.63
+PED-00197,09/10/2026,Este  ,Rosa Mamani,Monitor,3,$ 214.70
+PED-00198,2026-02-03,Oeste  ,Rosa Mamani,Laptop,2,$ 786.31
+PED-00199,11/25/2026,Oeste  ,Rosa Mamani,Teclado,11,$ 45.79
+PED-00200,2026-08-10,Norte,María Rojas,Monitor,3,$ 195.80
+PED-00201,2026-06-27,Este,Rosa Mamani,Monitor,5,$ 194.26
+PED-00202,2026-11-11,Sur,Rosa Mamani,Teclado,12,$ 48.62
+PED-00203,10/16/2026,Norte,ROSA MAMANI,Teclado,5,$ 46.36
+PED-00204,2026-08-02,Norte  ,Rosa Mamani,Audífonos,5,$ 71.99
+PED-00205,2026-09-05,Oeste  ,Ana Torres,Teclado,3,$ 44.46
+PED-00206,2026-08-26,Sur  ,María Rojas,Mouse,12,$ 27.44
+PED-00207,2026-07-24,Este,Carlos Huamán,Teclado,2,$ 42.91
+PED-00208,03/14/2026,Este  ,Carlos Huamán,Monitor,4,$ 229.43
+PED-00209,2026-06-17,Este,Carlos Huamán,Monitor,9,$ 208.61
+PED-00210,09/12/2026,Oeste  ,Luis Quispe,Teclado,10,$ 43.68
+PED-00211,2026-05-25,Oeste  ,Ana Torres,Laptop,7,$ 787.77
+PED-00212,-3,Este,Rosa Mamani,Teclado,9,$ 42.25
+PED-00213,05/28/2026,Oeste  ,Rosa Mamani,Audífonos,11,$ 71.55
+PED-00214,2026-02-19,Este  ,Luis Quispe,Monitor,10,$ 210.38
+PED-00215,01/21/2026,Sur  ,Rosa Mamani,Audífonos,8,$ 65.09
+PED-00216,2026-03-13,Este,Rosa Mamani,Audífonos,12,$ 74.80
+PED-00217,2026-06-22,Oeste  ,Ana Torres,Audífonos,6,$ 67.64
+PED-00218,2026-08-02,Norte  ,Rosa Mamani,Laptop,10,$ 803.68
+PED-00219,2026-10-26,Oeste,Luis Quispe,Laptop,1,$ 862.34
+PED-00220,04/08/2026,Este  ,Luis Quispe,Laptop,7,$ 850.31
+PED-00221,2026-08-30,Norte,Rosa Mamani,Audífonos,6,$ 76.97
+PED-00222,2026-09-27,Sur  ,María Rojas,Mouse,9,$ 24.27
+PED-00223,2026-11-09,Sur  ,Luis Quispe,Teclado,5,$ 47.44
+PED-00224,2026-12-20,Este  ,María Rojas,Monitor,5,$ 194.12
+PED-00225,2026-07-14,Oeste  ,Luis Quispe,Audífonos,5,$ 63.59
+PED-00226,2026-06-27,Este  ,Rosa Mamani,Laptop,5,$ 923.61
+PED-00227,2026-03-12,Sur,ROSA MAMANI,Teclado,4,$ 46.24
+PED-00228,2026-02-21,Oeste,Luis Quispe,Laptop,1,$ 928.97
+PED-00229,2026-07-28,Oeste  ,María Rojas,Monitor,6,$ 200.99
+PED-00230,2026-02-15,Sur,Luis Quispe,Laptop,7,$ 914.98
+PED-00231,2026-01-19,Oeste  ,María Rojas,Monitor,1,$ 189.39
+PED-00232,2026-11-05,Este  ,Rosa Mamani,Audífonos,9,$ 69.91
+PED-00233,2026-09-16,Sur,Carlos Huamán,Monitor,11,$ 199.81
+PED-00234,2026-01-08,Este,Carlos Huamán,Monitor,7,$ 210.64
+PED-00235,2026-07-25,Sur,Luis Quispe,Laptop,1,$ 809.33
+PED-00236,2026-08-17,Este  ,Rosa Mamani,Monitor,1,$ 199.99
+PED-00237,2026-12-21,Norte  ,Carlos Huamán,Teclado,11,$ 45.02
+PED-00238,2026-12-20,Este  ,Luis Quispe,Teclado,3,$ 44.80
+PED-00239,2026-11-07,Oeste,Rosa Mamani,Mouse,2,$ 25.13
+PED-00240,2026-12-27,Norte,Rosa Mamani,Audífonos,4,$ 71.02
+PED-00241,2026-03-26,Oeste,Rosa Mamani,Monitor,8,$ 192.82
+PED-00242,2026-08-17,Oeste,Carlos Huamán,Audífonos,10,$ 63.81
+PED-00243,2026-12-11,Norte  ,Ana Torres,Mouse,12,$ 23.59
+PED-00244,2026-01-24,Norte,Ana Torres,Laptop,8,$ 770.39
+PED-00245,2026-04-03,Oeste  ,Carlos Huamán,Mouse,8,$ 26.85
+PED-00246,07/12/2026,Sur  ,Rosa Mamani,Mouse,7,$ 25.14
+PED-00247,2026-01-02,Este  ,Rosa Mamani,Monitor,7,$ 211.34
+PED-00248,2026-05-07,Sur  ,Ana Torres,Monitor,1,$ 223.00
+PED-00249,2026-11-11,Norte,Ana Torres,Mouse,10,$ 22.67
+PED-00250,2026-12-11,Norte,Carlos Huamán,Audífonos,8,$ 66.28
+PED-00251,2026-01-29,Este,Rosa Mamani,Monitor,6,$ 213.25
+PED-00252,2026-05-02,Sur,María Rojas,Teclado,1,$ 45.51
+PED-00253,2026-03-31,Oeste  ,MARÍA ROJAS,Audífonos,11,$ 72.40
+PED-00254,2026-06-13,Oeste,Luis Quispe,Audífonos,9,$ 69.63
+PED-00255,2026-06-03,Sur  ,Rosa Mamani,Monitor,7,$ 229.65
+PED-00256,2026-09-29,Sur  ,Ana Torres,Audífonos,8,$ 74.86
+PED-00257,2026-10-02,Sur,Rosa Mamani,Laptop,10,$ 771.72
+PED-00258,2026-04-07,Sur  ,María Rojas,Laptop,5,$ 927.69
+PED-00259,2026-04-19,Norte  ,Rosa Mamani,Laptop,12,$ 799.77
+PED-00260,2026-10-10,Este  ,María Rojas,Monitor,5,$ 199.99
+PED-00261,2026-09-12,Oeste  ,María Rojas,Audífonos,6,$ 68.80
+PED-00262,2026-04-24,Norte  ,Rosa Mamani,Audífonos,10,$ 73.08
+PED-00263,2026-03-20,Sur  ,Luis Quispe,Teclado,8,$ 45.46
+PED-00264,2026-05-12,Oeste  ,María Rojas,Teclado,3,$ 41.76
+PED-00265,2026-09-08,Norte,Ana Torres,Audífonos,11,$ 63.68
+PED-00266,2026-07-31,Sur,Ana Torres,Laptop,4,$ 850.97
+PED-00267,2026-01-31,Oeste  ,ROSA MAMANI,Teclado,9,$ 44.20
+PED-00268,2026-09-29,Este,Carlos Huamán,Laptop,3,$ 783.19
+PED-00269,2026-09-26,Sur  ,María Rojas,Laptop,7,$ 778.43
+PED-00270,2026-08-24,Sur  ,Ana Torres,Mouse,11,$ 27.46
+PED-00271,2026-02-17,Oeste  ,ANA TORRES,Laptop,12,$ 794.14
+PED-00272,2026-08-11,Este,Ana Torres,Mouse,4,$ 23.56
+PED-00273,2026-09-01,Norte  ,Rosa Mamani,Audífonos,11,$ 63.46
+PED-00274,2026-01-09,Sur  ,María Rojas,Teclado,3,$ 45.58
+PED-00275,2026-07-19,Este  ,Luis Quispe,Audífonos,12,$ 73.14
+PED-00276,06/27/2026,Oeste,María Rojas,Audífonos,10,$ 73.77
+PED-00277,2026-07-23,Este,Carlos Huamán,Audífonos,8,$ 66.19
+PED-00278,2026-07-12,Oeste,María Rojas,Audífonos,4,$ 72.98
+PED-00279,2026-05-18,Sur  ,Ana Torres,Laptop,2,$ 765.88
+PED-00280,2026-08-16,Este,Luis Quispe,Teclado,7,$ 44.54
+PED-00281,2026-09-20,Norte,Ana Torres,Audífonos,10,$ 71.37
+PED-00282,07/17/2026,Oeste  ,Rosa Mamani,Teclado,4,$ 45.65
+PED-00283,2026-12-17,Sur  ,Carlos Huamán,Monitor,3,$ 191.66
+PED-00284,2026-05-22,Oeste,Luis Quispe,Mouse,12,$ 25.63
+PED-00285,2026-11-12,Norte,Carlos Huamán,Audífonos,6,$ 74.78
+PED-00286,2026-06-18,Oeste,Rosa Mamani,Mouse,12,$ 23.50
+PED-00287,2026-04-01,Este  ,Carlos Huamán,Teclado,10,$ 47.54
+PED-00288,2026-07-12,Oeste  ,Rosa Mamani,Teclado,4,$ 45.83
+PED-00289,2026-04-03,Norte  ,Luis Quispe,Audífonos,8,$ 74.17
+PED-00290,2026-07-29,Sur  ,Luis Quispe,Laptop,12,$ 836.93
+PED-00291,2026-02-07,Oeste  ,Carlos Huamán,Mouse,9,$ 22.68
+PED-00292,2026-12-26,Norte,María Rojas,Teclado,3,$ 46.32
+PED-00293,2026-10-16,Oeste  ,Carlos Huamán,Laptop,2,$ 766.79
+PED-00294,2026-04-24,Sur  ,Carlos Huamán,Teclado,11,$ 45.80
+PED-00295,2026-03-19,Norte  ,Carlos Huamán,Audífonos,2,$ 64.62
+PED-00296,2026-06-28,Oeste,María Rojas,Monitor,8,$ 193.10
+PED-00297,06/13/2026,Norte,MARÍA ROJAS,Mouse,11,$ 23.05
+PED-00298,2026-05-05,Sur  ,Carlos Huamán,Monitor,4,$ 222.51
+PED-00299,2026-04-06,Oeste  ,ROSA MAMANI,Monitor,4,$ 207.88
+PED-00300,07/19/2026,Sur,Ana Torres,Mouse,10,$ 23.01
+PED-00301,2026-04-06,Sur  ,Carlos Huamán,Audífonos,9,$ 76.52
+PED-00302,2026-11-02,Oeste,Carlos Huamán,Teclado,10,$ 42.05
+PED-00303,2026-11-11,Sur  ,María Rojas,Teclado,2,$ 42.15
+PED-00304,2026-09-19,Sur  ,Carlos Huamán,Monitor,11,$ 211.57
+PED-00305,2026-10-12,Este,Carlos Huamán,Monitor,10,$ 191.25
+PED-00306,2026-01-05,Sur  ,Rosa Mamani,Teclado,11,$ 44.95
+PED-00307,2026-08-01,Oeste  ,Rosa Mamani,Mouse,1,$ 26.48
+PED-00308,05/30/2026,Sur  ,Carlos Huamán,Monitor,10,$ 220.19
+PED-00309,2026-10-09,Norte  ,María Rojas,Mouse,9,$ 26.61
+PED-00310,2026-08-14,Oeste,Luis Quispe,Laptop,5,$ 913.72
+PED-00311,2026-08-19,Norte  ,Ana Torres,Laptop,4,$ 800.68
+PED-00312,2026-12-19,Oeste,Luis Quispe,Audífonos,4,$ 74.28
+PED-00313,2026-06-29,Sur  ,María Rojas,Audífonos,5,$ 71.02
+PED-00314,2026-12-14,Sur  ,María Rojas,Audífonos,11,$ 64.78
+PED-00315,2026-05-08,Este,Carlos Huamán,Monitor,8,$ 194.97
+PED-00316,2026-11-18,Oeste,Ana Torres,Teclado,7,$ 45.14
+PED-00317,2026-12-22,Este  ,María Rojas,Teclado,10,$ 40.52
+PED-00318,2026-08-23,Este,Carlos Huamán,Laptop,4,$ 929.58
+PED-00319,2026-09-11,Este  ,Luis Quispe,Monitor,10,$ 224.80
+PED-00320,2026-12-16,Norte,Carlos Huamán,Teclado,1,$ 41.62
+PED-00321,2026-08-14,Oeste,Luis Quispe,Monitor,11,$ 201.68
+PED-00322,2026-02-17,Este,Luis Quispe,Teclado,1,$ 44.07
+PED-00323,2026-12-25,Oeste,Ana Torres,Teclado,4,$ 44.79
+PED-00324,2026-10-31,Oeste,MARÍA ROJAS,Monitor,2,$ 230.50
+PED-00325,2026-12-22,Norte,Ana Torres,Mouse,2,$ 24.07
+PED-00326,2026-03-12,Sur,ROSA MAMANI,Teclado,1,$ 45.99
+PED-00327,2026-08-14,Sur,Rosa Mamani,Monitor,11,$ 207.58
+PED-00328,2026-02-14,Sur,Carlos Huamán,Monitor,6,$ 229.46
+PED-00329,2026-03-13,Norte,Rosa Mamani,Teclado,12,$ 45.97
+PED-00330,2026-12-04,Sur,María Rojas,Laptop,11,$ 774.28
+PED-00331,2026-09-11,Sur  ,Ana Torres,Monitor,9,$ 226.33
+PED-00332,2026-07-04,Sur  ,Rosa Mamani,Laptop,7,$ 827.12
+PED-00333,2026-08-30,Norte,Ana Torres,Monitor,5,$ 198.06
+PED-00334,2026-07-23,Oeste  ,Ana Torres,Laptop,11,$ 856.22
+PED-00335,2026-03-20,Este,Luis Quispe,Audífonos,3,$ 70.51
+PED-00336,2026-10-28,Norte  ,Luis Quispe,Mouse,1,$ 23.72
+PED-00337,2026-03-01,Norte  ,Luis Quispe,Mouse,2,$ 22.56
+PED-00338,12/26/2026,Oeste  ,María Rojas,Monitor,3,$ 204.62
+PED-00339,2026-03-02,Norte  ,María Rojas,Teclado,9,$ 41.07
+PED-00340,11/18/2026,Oeste  ,ROSA MAMANI,Audífonos,3,$ 68.15
+PED-00341,2026-02-22,Norte,Ana Torres,Teclado,1,$ 48.23
+PED-00342,05/06/2026,Este  ,Luis Quispe,Laptop,1,$ 858.99
+PED-00343,2026-04-25,Oeste  ,Ana Torres,Mouse,10,$ 24.36
+PED-00344,2026-12-11,Sur,Ana Torres,Audífonos,7,$ 63.96
+PED-00345,2026-05-25,Este  ,CARLOS HUAMÁN,Mouse,1,$ 24.34
+PED-00346,2026-10-16,Sur  ,Carlos Huamán,Teclado,4,$ 47.09
+PED-00347,2026-05-06,Oeste,María Rojas,Audífonos,11,$ 74.75
+PED-00348,06/21/2026,Oeste  ,Rosa Mamani,Laptop,4,$ 836.37
+PED-00349,2026-03-14,Norte,Rosa Mamani,Laptop,7,$ 884.14
+PED-00350,2026-08-23,Norte,Carlos Huamán,Teclado,2,$ 45.83
+PED-00351,2026-08-11,Sur,María Rojas,Laptop,7,$ 884.12
+PED-00352,2026-06-12,Sur,Luis Quispe,Teclado,10,$ 41.48
+PED-00353,2026-03-26,Este  ,María Rojas,Laptop,4,$ 841.83
+PED-00354,2026-05-16,Norte,María Rojas,Mouse,12,$ 25.98
+PED-00355,2026-04-21,Este,LUIS QUISPE,Laptop,6,$ 832.36
+PED-00356,2026-12-13,Sur,Carlos Huamán,Laptop,9,$ 892.17
+PED-00357,2026-02-18,Sur,LUIS QUISPE,Monitor,3,$ 197.32
+PED-00358,2026-07-10,Norte  ,Ana Torres,Mouse,1,$ 27.49
+PED-00359,2026-11-27,Sur,María Rojas,Monitor,2,$ 190.79
+PED-00360,2026-01-26,Oeste  ,Carlos Huamán,Mouse,11,$ 24.63
+PED-00361,2026-04-20,Este  ,Luis Quispe,Teclado,1,$ 46.03
+PED-00362,2026-05-06,Oeste  ,Carlos Huamán,Audífonos,1,$ 64.23
+PED-00363,2026-03-12,Sur,María Rojas,Mouse,8,$ 25.22
+PED-00364,2026-06-26,Este  ,Ana Torres,Mouse,6,$ 25.49
+PED-00365,05/24/2026,Oeste  ,Luis Quispe,Laptop,3,$ 782.02
+PED-00366,2026-05-17,Norte,Carlos Huamán,Monitor,6,$ 228.28
+PED-00367,2026-04-01,Este  ,Ana Torres,Monitor,12,$ 218.42
+PED-00368,2026-10-16,Sur  ,Luis Quispe,Audífonos,8,$ 63.53
+PED-00369,2026-04-30,Norte  ,ROSA MAMANI,Laptop,4,$ 902.10
+PED-00370,2026-04-01,Este,ROSA MAMANI,Teclado,12,$ 48.76
+PED-00371,2026-09-27,Norte  ,Carlos Huamán,Laptop,10,$ 782.18
+PED-00372,2026-06-15,Sur  ,Carlos Huamán,Teclado,11,$ 43.36
+PED-00373,2026-12-22,Este,Luis Quispe,Audífonos,7,$ 67.30
+PED-00374,2026-03-07,Norte  ,Rosa Mamani,Teclado,1,$ 42.14
+PED-00375,2026-11-10,Norte  ,Ana Torres,Teclado,4,$ 43.62
+PED-00376,2026-03-27,Norte  ,María Rojas,Teclado,4,$ 42.75
+PED-00377,2026-06-29,Norte,CARLOS HUAMÁN,Laptop,12,$ 836.34
+PED-00378,2026-07-31,Oeste  ,Ana Torres,Monitor,8,$ 222.13
+PED-00379,2026-11-30,Sur,Ana Torres,Audífonos,5,$ 63.28
+PED-00380,02/23/2026,Sur  ,Ana Torres,Teclado,9,$ 48.98
+PED-00381,2026-06-23,Oeste,Luis Quispe,Laptop,10,$ 916.26
+PED-00382,2026-01-28,Sur,Rosa Mamani,Monitor,12,$ 227.87
+PED-00383,2026-05-16,Este,CARLOS HUAMÁN,Audífonos,10,$ 70.70
+PED-00384,03/20/2026,Norte  ,ROSA MAMANI,Mouse,8,$ 23.50
+PED-00385,2026-04-16,Este,Ana Torres,Laptop,5,$ 898.43
+PED-00386,2026-09-08,Este,Carlos Huamán,Mouse,3,$ 24.36
+PED-00387,2026-07-09,Norte  ,María Rojas,Mouse,4,$ 26.69
+PED-00388,2026-02-01,Norte,Rosa Mamani,Audífonos,7,$ 76.59
+PED-00389,2026-04-27,Oeste  ,Carlos Huamán,Audífonos,10,$ 75.34
+PED-00390,06/03/2026,Norte,Carlos Huamán,Mouse,3,$ 27.25
+PED-00391,2026-04-19,Sur,Carlos Huamán,Monitor,4,$ 230.89
+PED-00392,2026-11-01,Norte,Carlos Huamán,Monitor,9,$ 202.70
+PED-00393,2026-09-24,Norte  ,Luis Quispe,Teclado,3,$ 45.60
+PED-00394,2026-02-21,Norte  ,María Rojas,Audífonos,7,$ 66.70
+PED-00395,2026-10-20,Norte,Luis Quispe,Mouse,10,$ 25.54
+PED-00396,2026-01-20,Este,CARLOS HUAMÁN,Mouse,5,$ 26.99
+PED-00397,2026-06-22,Este  ,Carlos Huamán,Laptop,12,$ 881.42
+PED-00398,2026-03-10,Oeste  ,Carlos Huamán,Monitor,10,$ 216.11
+PED-00399,2026-08-15,Oeste  ,María Rojas,Monitor,1,$ 210.64
+PED-00400,2026-02-03,Oeste,Rosa Mamani,Monitor,10,$ 190.22
+PED-00401,2026-04-13,Sur,María Rojas,Monitor,12,$ 197.36
+PED-00402,2026-08-26,Norte,Carlos Huamán,Teclado,10,$ 44.51
+PED-00403,2026-10-28,Este,María Rojas,Mouse,12,$ 26.65
+PED-00404,05/26/2026,Norte,Luis Quispe,Laptop,4,$ 875.05
+PED-00405,2026-05-18,Norte,Luis Quispe,Monitor,11,$ 196.27
+PED-00406,2026-04-25,Este  ,Carlos Huamán,Laptop,6,$ 843.03
+PED-00407,2026-08-27,Oeste,MARÍA ROJAS,Monitor,9,$ 216.19
+PED-00408,2026-05-25,Norte  ,MARÍA ROJAS,Audífonos,11,$ 67.55
+PED-00409,2026-05-14,Este,Luis Quispe,Teclado,1,$ 47.75
+PED-00410,2026-07-26,Sur,María Rojas,Audífonos,5,$ 75.70
+PED-00411,2026-07-18,Sur  ,Luis Quispe,Mouse,11,$ 25.17
+PED-00412,2026-12-10,Este,Rosa Mamani,Mouse,3,$ 23.97
+PED-00413,2026-03-07,Sur  ,Luis Quispe,Mouse,6,$ 23.62
+PED-00414,2026-08-04,Este  ,María Rojas,Teclado,8,$ 48.16
+PED-00415,2026-01-28,Norte  ,Rosa Mamani,Mouse,2,$ 26.84
+PED-00416,2026-09-29,Norte,Luis Quispe,Mouse,6,$ 24.55
+PED-00417,2026-08-23,Sur,Luis Quispe,Audífonos,6,$ 71.88
+PED-00418,2026-08-20,Sur,Ana Torres,Laptop,3,$ 869.46
+PED-00419,2026-07-26,Oeste  ,ROSA MAMANI,Mouse,4,$ 26.15
+PED-00420,2026-06-14,Sur,Luis Quispe,Laptop,4,$ 882.90
+PED-00421,2026-06-09,Oeste  ,Ana Torres,Teclado,5,$ 49.04
+PED-00422,2026-09-24,Este  ,Luis Quispe,Mouse,6,$ 27.48
+PED-00423,2026-07-03,Sur  ,LUIS QUISPE,Mouse,12,$ 27.42
+PED-00424,2026-01-12,Sur,Ana Torres,Monitor,7,$ 225.81
+PED-00425,2026-10-01,Norte,Ana Torres,Teclado,1,$ 46.71
+PED-00426,2026-08-16,Este  ,Luis Quispe,Mouse,12,$ 25.93
+PED-00427,2026-06-04,Norte  ,Luis Quispe,Laptop,7,$ 906.21
+PED-00428,2026-09-19,Norte  ,Ana Torres,Laptop,8,$ 798.77
+PED-00429,2026-05-15,Sur  ,María Rojas,Monitor,3,$ 190.66
+PED-00430,2026-04-17,Oeste  ,Ana Torres,Mouse,11,$ 22.95
+PED-00431,2026-10-21,Sur,Ana Torres,Laptop,12,$ 888.01
+PED-00432,2026-11-26,Este  ,Ana Torres,Teclado,3,$ 48.37
+PED-00433,2026-07-04,Este  ,Ana Torres,Teclado,1,$ 40.59
+PED-00434,2026-12-06,Este  ,Rosa Mamani,Monitor,5,$ 225.90
+PED-00435,2026-07-10,Sur,Carlos Huamán,Laptop,5,$ 907.07
+PED-00436,2026-08-04,Sur,Ana Torres,Mouse,3,$ 23.02
+PED-00437,2026-09-05,Oeste,María Rojas,Audífonos,10,$ 63.40
+PED-00438,2026-09-05,Norte  ,Ana Torres,Monitor,5,$ 216.51
+PED-00439,2026-12-27,Sur  ,Rosa Mamani,Laptop,2,$ 838.58
+PED-00440,2026-09-04,Oeste,Rosa Mamani,Monitor,10,$ 191.29
+PED-00441,2026-09-16,Oeste,CARLOS HUAMÁN,Monitor,6,$ 199.12
+PED-00442,2026-01-26,Oeste  ,Ana Torres,Teclado,8,$ 44.50
+PED-00443,08/18/2026,Oeste  ,Carlos Huamán,Audífonos,12,$ 72.15
+PED-00444,2026-07-26,Norte,Rosa Mamani,Laptop,11,$ 816.78
+PED-00445,2026-10-15,Oeste  ,Ana Torres,Audífonos,4,$ 74.82
+PED-00446,2026-10-14,Oeste  ,Ana Torres,Teclado,2,$ 47.33
+PED-00447,2026-01-02,Este  ,Ana Torres,Monitor,3,$ 209.68
+PED-00448,2026-02-24,Sur,Carlos Huamán,Mouse,4,$ 24.79
+PED-00449,2026-06-23,Oeste,Rosa Mamani,Monitor,2,$ 221.43
+PED-00450,2026-08-23,Sur  ,ANA TORRES,Mouse,9,$ 27.18
+PED-00451,2026-09-05,Sur,Luis Quispe,Audífonos,2,$ 68.42
+PED-00452,2026-11-07,Oeste  ,Luis Quispe,Audífonos,5,$ 68.57
+PED-00453,2026-05-31,Sur,Rosa Mamani,Teclado,5,$ 48.09
+PED-00454,2026-06-10,Sur,María Rojas,Audífonos,11,$ 67.83
+PED-00455,2026-12-30,Sur  ,María Rojas,Monitor,9,$ 209.18
+PED-00456,2026-12-08,Este  ,Rosa Mamani,Audífonos,2,$ 63.35
+PED-00457,2026-01-28,Sur  ,Luis Quispe,Monitor,5,$ 217.70
+PED-00458,2026-02-01,Este,Ana Torres,Monitor,6,$ 223.19
+PED-00459,2026-11-12,Sur  ,María Rojas,Laptop,12,$ 877.96
+PED-00460,2026-07-18,Este,MARÍA ROJAS,Mouse,4,$ 25.60
+PED-00461,,Este,Luis Quispe,Mouse,5,$ 24.74
+PED-00462,2026-04-06,Norte  ,MARÍA ROJAS,Laptop,9,$ 809.92
+PED-00463,2026-10-27,Norte  ,Luis Quispe,Monitor,1,$ 195.46
+PED-00464,11/02/2026,Este  ,Rosa Mamani,Teclado,6,$ 41.16
+PED-00465,2026-09-27,Sur,Luis Quispe,Teclado,7,$ 45.39
+PED-00466,2026-02-17,Sur  ,María Rojas,Mouse,4,$ 27.25
+PED-00467,2026-09-29,Norte,Carlos Huamán,Audífonos,4,$ 75.66
+PED-00468,2026-11-15,Norte  ,Ana Torres,Audífonos,7,$ 66.59
+PED-00469,2026-01-13,Este  ,María Rojas,Teclado,11,$ 42.23
+PED-00470,2026-02-12,Sur,Luis Quispe,Audífonos,11,$ 71.81
+PED-00471,2026-12-17,Norte,Carlos Huamán,Monitor,11,$ 223.30
+PED-00472,2026-12-18,Oeste  ,ANA TORRES,Laptop,1,$ 795.26
+PED-00473,10/13/2026,Sur  ,Carlos Huamán,Teclado,11,$ 44.14
+PED-00474,2026-01-09,Norte,Rosa Mamani,Teclado,2,$ 47.30
+PED-00475,2026-01-24,Norte  ,Ana Torres,Audífonos,5,$ 74.02
+PED-00476,11/07/2026,Oeste  ,Ana Torres,Teclado,8,$ 41.91
+PED-00477,2026-03-11,Este,María Rojas,Monitor,1,$ 212.25
+PED-00478,2026-03-14,Norte  ,Ana Torres,Audífonos,5,$ 65.94
+PED-00479,2026-04-19,Sur,Rosa Mamani,Teclado,5,$ 42.25
+PED-00480,2026-12-10,Norte  ,Ana Torres,Monitor,5,$ 217.21
+PED-00481,2026-02-20,Oeste  ,Luis Quispe,Teclado,2,$ 43.07
+PED-00482,2026-04-10,Oeste  ,María Rojas,Laptop,12,$ 864.31
+PED-00483,2026-10-18,Este  ,María Rojas,Audífonos,4,$ 74.00
+PED-00484,2026-05-22,Sur  ,Carlos Huamán,Mouse,8,$ 24.29
+PED-00485,2026-09-07,Sur,Luis Quispe,Teclado,9,$ 42.27
+PED-00486,2026-02-08,Norte  ,Luis Quispe,Laptop,1,$ 858.77
+PED-00487,2026-10-04,Sur  ,Rosa Mamani,Audífonos,12,$ 75.00
+PED-00488,2026-08-26,Norte  ,Ana Torres,Monitor,11,$ 199.03
+PED-00489,2026-12-17,Sur  ,Rosa Mamani,Audífonos,10,$ 72.23
+PED-00490,2026-09-05,Norte,Luis Quispe,Monitor,2,$ 200.10
+PED-00491,2026-01-22,Este  ,Carlos Huamán,Monitor,1,$ 190.68
+PED-00492,2026-02-22,Este  ,Rosa Mamani,Teclado,3,$ 43.89
+PED-00493,2026-07-07,Norte  ,Luis Quispe,Mouse,9,$ 24.53
+PED-00494,2026-09-07,Norte,Luis Quispe,Teclado,2,$ 45.13
+PED-00495,2026-04-19,Sur  ,Ana Torres,Teclado,11,$ 42.57
+PED-00496,2026-02-28,Oeste  ,Luis Quispe,Teclado,11,$ 48.00
+PED-00497,05/05/2026,Sur,Ana Torres,Laptop,10,$ 789.97
+PED-00498,2026-05-13,Oeste,María Rojas,Monitor,2,$ 198.10
+PED-00499,2026-08-30,Sur,Rosa Mamani,Audífonos,3,$ 74.12
+PED-00500,2026-11-16,Este,María Rojas,Monitor,8,$ 214.05
+PED-00501,2026-04-28,Sur,ROSA MAMANI,Laptop,9,$ 881.34
+PED-00502,11/07/2026,Oeste,Rosa Mamani,Monitor,9,$ 220.60
+PED-00503,2026-09-04,Norte  ,María Rojas,Laptop,1,$ 883.60
+PED-00504,2026-04-28,Oeste  ,Rosa Mamani,Mouse,2,$ 24.63
+PED-00505,2026-09-02,Norte  ,Rosa Mamani,Teclado,7,$ 42.82
+PED-00506,2026-12-30,Norte,Carlos Huamán,Laptop,11,$ 799.92
+PED-00507,2026-07-29,Sur  ,María Rojas,Teclado,5,$ 48.19
+PED-00508,2026-10-17,Este  ,Carlos Huamán,Mouse,9,$ 26.42
+PED-00509,2026-04-02,Oeste  ,Rosa Mamani,Mouse,6,$ 26.37
+PED-00510,2026-03-12,Norte,Luis Quispe,Mouse,2,$ 23.57
+PED-00511,2026-06-23,Norte,Ana Torres,Mouse,2,$ 26.62
+PED-00512,2026-11-04,Norte  ,Ana Torres,Mouse,10,$ 22.69
+PED-00513,2026-07-25,Este,Luis Quispe,Mouse,11,$ 24.97
+PED-00514,2026-04-14,Este,ROSA MAMANI,Laptop,9,$ 852.69
+PED-00515,2026-11-11,Norte  ,Ana Torres,Monitor,3,$ 192.65
+PED-00516,2026-07-24,Oeste  ,Rosa Mamani,Teclado,1,$ 47.13
+PED-00517,2026-02-16,Este  ,María Rojas,Laptop,4,$ 868.08
+PED-00518,2026-08-21,Norte  ,Rosa Mamani,Monitor,2,$ 212.46
+PED-00519,2026-05-31,Norte  ,Rosa Mamani,Audífonos,5,$ 72.72
+PED-00520,2026-10-16,Sur  ,Carlos Huamán,Mouse,11,$ 24.80
+PED-00521,2026-01-15,Este,Luis Quispe,Audífonos,11,$ 72.82
+PED-00522,2026-07-31,Norte  ,Ana Torres,Teclado,7,$ 46.56
+PED-00523,2026-02-08,Sur  ,Luis Quispe,Teclado,10,$ 42.92
+PED-00524,2026-09-13,Sur,Luis Quispe,Monitor,4,$ 197.52
+PED-00525,2026-11-13,Norte,Carlos Huamán,Monitor,10,$ 189.28
+PED-00526,2026-01-22,Este  ,Rosa Mamani,Audífonos,5,$ 69.87
+PED-00527,2026-05-24,Sur,Carlos Huamán,Audífonos,8,$ 76.16
+PED-00528,2026-09-15,Sur  ,Rosa Mamani,Laptop,8,$ 818.66
+PED-00529,2026-01-07,Oeste,Rosa Mamani,Laptop,5,$ 796.82
+PED-00530,2026-05-02,Este  ,Carlos Huamán,Teclado,4,$ 44.27
+PED-00531,2026-07-06,Este  ,Luis Quispe,Teclado,10,$ 46.67
+PED-00532,2026-05-19,Oeste  ,Luis Quispe,Laptop,8,$ 901.96
+PED-00533,2026-08-04,Este  ,Rosa Mamani,Monitor,10,$ 191.00
+PED-00534,2026-12-20,Sur  ,Ana Torres,Laptop,8,$ 891.58
+PED-00535,2026-07-04,Este  ,ANA TORRES,Teclado,6,$ 48.31
+PED-00536,2026-04-12,Sur  ,Rosa Mamani,Audífonos,8,$ 73.85
+PED-00537,2026-02-10,Este  ,Luis Quispe,Mouse,3,$ 25.70
+PED-00538,2026-08-04,Oeste,MARÍA ROJAS,Teclado,4,$ 43.32
+PED-00539,2026-12-30,Oeste  ,María Rojas,Teclado,12,$ 45.78
+PED-00540,2026-07-31,Norte,María Rojas,Mouse,12,$ 26.00
+PED-00541,2026-04-18,Norte,CARLOS HUAMÁN,Laptop,9,$ 774.15
+PED-00542,2026-09-26,Norte,Luis Quispe,Mouse,2,$ 25.77
+PED-00543,2026-06-08,Este  ,Luis Quispe,Mouse,9,$ 26.69
+PED-00544,2026-01-18,Este  ,Rosa Mamani,Laptop,5,$ 858.25
+PED-00545,2026-12-24,Oeste  ,Rosa Mamani,Monitor,5,$ 227.17
+PED-00546,2026-10-04,Norte  ,Carlos Huamán,Mouse,5,$ 23.28
+PED-00547,2026-01-01,Sur  ,Rosa Mamani,Laptop,1,$ 881.92
+PED-00548,2026-09-02,Oeste  ,Ana Torres,Mouse,9,$ 24.37
+PED-00549,2026-10-15,Sur,Carlos Huamán,Mouse,7,$ 23.60
+PED-00550,2026-08-05,Este  ,Rosa Mamani,Laptop,5,$ 835.19
+PED-00551,2026-04-04,Norte  ,María Rojas,Laptop,12,$ 870.87
+PED-00552,06/14/2026,Norte,Ana Torres,Monitor,5,$ 200.31
+PED-00553,2026-01-05,Sur,María Rojas,Mouse,7,$ 24.06
+PED-00554,2026-07-10,Norte  ,LUIS QUISPE,Mouse,1,$ 23.83
+PED-00555,2026-02-06,Sur,María Rojas,Mouse,7,$ 26.64
+PED-00556,2026-05-08,Oeste,Ana Torres,Laptop,4,$ 843.34
+PED-00557,2026-09-24,Sur  ,María Rojas,Laptop,6,$ 791.96
+PED-00558,2026-10-09,Este  ,Luis Quispe,Laptop,6,$ 915.88
+PED-00559,2026-02-27,Oeste  ,MARÍA ROJAS,Monitor,10,$ 194.03
+PED-00560,2026-01-05,Oeste,Ana Torres,Monitor,4,$ 195.62
+PED-00561,2026-12-18,Norte,Luis Quispe,Laptop,12,$ 856.18
+PED-00562,2026-03-06,Este  ,Carlos Huamán,Laptop,12,$ 797.80
+PED-00563,2026-07-03,Este,Carlos Huamán,Mouse,9,$ 23.97
+PED-00564,2026-04-08,Este  ,María Rojas,Mouse,10,$ 27.07
+PED-00565,03/24/2026,Sur  ,María Rojas,Audífonos,9,$ 68.14
+PED-00566,2026-11-23,Sur,María Rojas,Laptop,10,$ 805.59
+PED-00567,2026-12-04,Oeste,Carlos Huamán,Laptop,9,$ 791.20
+PED-00568,2026-06-15,Este,ANA TORRES,Teclado,1,$ 48.02
+PED-00569,2026-04-02,Sur,Ana Torres,Monitor,1,$ 212.98
+PED-00570,2026-12-03,Este,Rosa Mamani,Mouse,12,$ 22.85
+PED-00571,2026-12-02,Norte  ,Ana Torres,Monitor,6,$ 212.44
+PED-00572,2026-07-08,Norte  ,Ana Torres,Mouse,5,$ 22.89
+PED-00573,09/23/2026,Sur  ,Rosa Mamani,Monitor,11,$ 199.45
+PED-00574,2026-10-13,Oeste,Rosa Mamani,Monitor,6,$ 217.33
+PED-00575,2026-02-23,Sur  ,Luis Quispe,Mouse,9,$ 27.49
+PED-00576,2026-06-30,Este  ,Carlos Huamán,Mouse,12,$ 24.12
+PED-00577,2026-10-16,Oeste  ,Carlos Huamán,Monitor,8,$ 229.31
+PED-00578,2026-01-18,Norte,María Rojas,Laptop,1,$ 816.06
+PED-00579,2026-04-20,Norte  ,Rosa Mamani,Monitor,9,$ 212.97
+PED-00580,03/21/2026,Oeste  ,María Rojas,Audífonos,6,$ 75.45
+PED-00581,2026-04-30,Este,Rosa Mamani,Monitor,4,$ 219.84
+PED-00582,2026-09-05,Norte  ,ROSA MAMANI,Teclado,7,$ 41.21
+PED-00583,2026-06-21,Oeste  ,Ana Torres,Laptop,4,$ 892.11
+PED-00584,2026-01-06,Oeste,Ana Torres,Audífonos,6,$ 70.56
+PED-00585,2026-06-17,Sur,CARLOS HUAMÁN,Monitor,8,$ 220.62
+PED-00586,09/16/2026,Oeste  ,Luis Quispe,Audífonos,3,$ 67.71
+PED-00587,2026-10-20,Oeste  ,ROSA MAMANI,Mouse,7,$ 26.37
+PED-00588,2026-03-11,Sur  ,Rosa Mamani,Monitor,4,$ 212.57
+PED-00589,2026-05-07,Este  ,Rosa Mamani,Audífonos,2,$ 64.58
+PED-00590,2026-08-05,Sur  ,Ana Torres,Mouse,5,$ 23.35
+PED-00591,2026-11-12,Oeste,Luis Quispe,Teclado,4,$ 46.67
+PED-00592,2026-02-13,Norte,Luis Quispe,Monitor,5,$ 189.58
+PED-00593,2026-06-06,Norte  ,Rosa Mamani,Laptop,4,$ 799.65
+PED-00594,2026-05-13,Sur,Rosa Mamani,Audífonos,1,$ 66.58
+PED-00595,2026-05-26,Este,Ana Torres,Laptop,2,$ 831.07
+PED-00596,2026-12-06,Este,CARLOS HUAMÁN,Teclado,4,$ 49.32
+PED-00597,12/30/2026,Este  ,,Audífonos,2,$ 65.61
+PED-00598,2026-08-23,Norte,Rosa Mamani,Audífonos,5,$ 67.67
+PED-00599,03/22/2026,Este  ,Luis Quispe,Mouse,9,$ 23.88
+PED-00600,2026-11-17,Oeste,María Rojas,Laptop,4,$ 790.79
+PED-00601,2026-12-03,Oeste,Rosa Mamani,Mouse,3,$ 24.63
+PED-00602,2026-11-06,Sur,Rosa Mamani,Teclado,9,$ 46.66
+PED-00603,2026-03-12,Sur  ,Luis Quispe,Monitor,11,$ 228.19
+PED-00604,06/12/2026,Norte,Luis Quispe,Monitor,12,$ 190.24
+PED-00605,2026-07-31,Este  ,María Rojas,Teclado,3,$ 47.51
+PED-00606,2026-03-09,Este,Luis Quispe,Laptop,11,$ 769.43
+PED-00607,2026-12-19,Sur  ,María Rojas,Laptop,3,$ 909.86
+PED-00608,2026-08-31,Sur,ANA TORRES,Mouse,5,$ 27.25
+PED-00609,2026-12-10,Sur,Carlos Huamán,Monitor,10,$ 209.58
+PED-00610,2026-08-23,Oeste  ,Rosa Mamani,Teclado,12,$ 47.92
+PED-00611,2026-07-21,Norte,Ana Torres,Teclado,4,$ 45.17
+PED-00612,2026-01-21,Norte,Carlos Huamán,Mouse,5,$ 26.37
+PED-00613,2026-08-25,Este,Luis Quispe,Teclado,8,$ 47.97
+PED-00614,2026-02-16,Norte,Rosa Mamani,Mouse,3,$ 24.47
+PED-00615,08/19/2026,Oeste,Ana Torres,Teclado,5,$ 43.42
+PED-00616,03/05/2026,Oeste  ,CARLOS HUAMÁN,Monitor,12,$ 222.22
+PED-00617,2026-11-10,Oeste  ,LUIS QUISPE,Audífonos,6,$ 70.92
+PED-00618,2026-03-25,Sur,María Rojas,Monitor,12,$ 221.28
+PED-00619,2026-05-28,Norte,Ana Torres,Mouse,10,$ 26.33
+PED-00620,2026-08-23,Oeste,Carlos Huamán,Laptop,4,$ 801.87
+PED-00621,2026-08-21,Norte,Rosa Mamani,Mouse,5,$ 25.60
+PED-00622,04/17/2026,Sur,Ana Torres,Audífonos,3,$ 74.95
+PED-00623,2026-11-05,Norte,Luis Quispe,Audífonos,3,$ 72.41
+PED-00624,2026-12-05,Sur  ,María Rojas,Audífonos,1,$ 64.30
+PED-00625,2026-06-15,Oeste,Rosa Mamani,Teclado,2,$ 43.14
+PED-00626,2026-03-04,Este  ,Rosa Mamani,Monitor,4,$ 218.22
+PED-00627,2026-01-30,Norte  ,Rosa Mamani,Audífonos,12,$ 67.02
+PED-00628,2026-06-12,Este,Carlos Huamán,Audífonos,9,$ 73.21
+PED-00629,2026-09-10,Sur  ,Ana Torres,Mouse,2,$ 22.62
+PED-00630,2026-04-17,Oeste  ,MARÍA ROJAS,Laptop,9,$ 902.03
+PED-00631,2026-01-06,Este  ,María Rojas,Monitor,5,$ 210.28
+PED-00632,2026-01-04,Este  ,Rosa Mamani,Teclado,10,$ 49.14
+PED-00633,2026-04-10,Este  ,Ana Torres,Monitor,11,$ 194.70
+PED-00634,2026-11-18,Este  ,Carlos Huamán,Monitor,12,$ 191.35
+PED-00635,2026-06-03,Este,María Rojas,Audífonos,6,$ 63.93
+PED-00636,2026-05-24,Este  ,Luis Quispe,Monitor,10,$ 214.44
+PED-00637,2026-11-01,Este  ,María Rojas,Monitor,7,$ 192.65
+PED-00638,2026-07-10,Este,Luis Quispe,Monitor,2,$ 204.72
+PED-00639,2026-04-14,Oeste,Rosa Mamani,Laptop,3,$ 797.34
+PED-00640,2026-09-26,Este,Ana Torres,Mouse,9,$ 25.88
+PED-00641,2026-04-16,Oeste  ,Rosa Mamani,Monitor,2,$ 189.17
+PED-00642,2026-12-18,Norte  ,Ana Torres,Laptop,2,$ 853.50
+PED-00643,2026-01-12,Este,Luis Quispe,Teclado,5,$ 42.99
+PED-00644,2026-08-14,Este,Ana Torres,Teclado,1,$ 49.12
+PED-00645,2026-09-21,Este  ,María Rojas,Audífonos,10,$ 66.43
+PED-00646,2026-06-09,Este  ,ANA TORRES,Laptop,8,$ 918.56
+PED-00647,2026-02-24,Norte  ,Rosa Mamani,Laptop,10,$ 872.01
+PED-00648,2026-11-12,Este,Rosa Mamani,Mouse,2,$ 27.37
+PED-00649,2026-10-18,Oeste,Carlos Huamán,Mouse,8,$ 23.66
+PED-00650,2026-03-15,Este  ,María Rojas,Monitor,6,$ 208.04
+PED-00651,2026-02-03,Este  ,Luis Quispe,Laptop,5,$ 895.55
+PED-00652,2026-10-22,Norte  ,Ana Torres,Audífonos,6,$ 70.79
+PED-00653,2026-06-04,Oeste  ,Luis Quispe,Laptop,9,$ 792.03
+PED-00654,07/16/2026,Sur  ,Carlos Huamán,Mouse,10,$ 26.44
+PED-00655,2026-12-22,Norte  ,Rosa Mamani,Audífonos,8,$ 67.56
+PED-00656,2026-08-16,Oeste,Rosa Mamani,Laptop,7,$ 820.66
+PED-00657,2026-02-16,Sur,Luis Quispe,Laptop,8,$ 855.31
+PED-00658,2026-11-12,Sur,María Rojas,Mouse,5,$ 25.35
+PED-00659,2026-08-11,Este,Rosa Mamani,Teclado,9,$ 44.14
+PED-00660,05/31/2026,Norte,María Rojas,Monitor,2,$ 225.17
+PED-00661,2026-05-01,Oeste  ,Carlos Huamán,Laptop,7,$ 838.98
+PED-00662,2026-12-06,Sur,María Rojas,Monitor,7,$ 195.48
+PED-00663,03/10/2026,Norte,Carlos Huamán,Monitor,11,$ 207.34
+PED-00664,2026-02-13,Oeste  ,Rosa Mamani,Monitor,7,$ 215.18
+PED-00665,2026-09-18,Oeste  ,Luis Quispe,Mouse,7,$ 25.52
+PED-00666,2026-09-13,Sur  ,Rosa Mamani,Audífonos,10,$ 68.14
+PED-00667,2026-10-18,Este,Ana Torres,Laptop,3,$ 889.13
+PED-00668,2026-05-24,Norte,Ana Torres,Audífonos,11,$ 71.87
+PED-00669,2026-06-09,Este,Rosa Mamani,Audífonos,8,$ 71.04
+PED-00670,2026-08-04,Este  ,Rosa Mamani,Teclado,12,$ 43.24
+PED-00671,05/14/2026,Oeste,María Rojas,Audífonos,12,$ 71.74
+PED-00672,09/06/2026,Norte  ,Rosa Mamani,Teclado,5,$ 42.98
+PED-00673,2026-01-08,Sur,María Rojas,Teclado,3,$ 42.85
+PED-00674,2026-09-06,Norte  ,Luis Quispe,Monitor,10,$ 228.23
+PED-00675,2026-09-11,Oeste  ,Carlos Huamán,Monitor,12,$ 215.78
+PED-00676,2026-10-23,Este,Ana Torres,Monitor,1,$ 196.04
+PED-00677,2026-09-01,Sur  ,Carlos Huamán,Mouse,8,$ 23.81
+PED-00678,08/11/2026,Oeste  ,Rosa Mamani,Audífonos,11,$ 76.38
+PED-00679,2026-09-30,Oeste  ,María Rojas,Laptop,2,$ 808.41
+PED-00680,2026-07-20,Sur,Luis Quispe,Audífonos,6,$ 70.67
+PED-00681,02/04/2026,Norte,María Rojas,Laptop,4,$ 888.29
+PED-00682,04/09/2026,Norte,Luis Quispe,Teclado,10,$ 46.24
+PED-00683,2026-02-14,Sur  ,Rosa Mamani,Laptop,3,$ 917.32
+PED-00684,2026-05-10,Norte  ,María Rojas,Monitor,7,$ 218.07
+PED-00685,2026-05-12,Norte  ,Carlos Huamán,Teclado,7,$ 43.49
+PED-00686,2026-05-13,Este,Carlos Huamán,Laptop,4,$ 868.75
+PED-00687,2026-11-27,Sur  ,Ana Torres,Monitor,8,$ 219.05
+PED-00688,01/18/2026,Este  ,CARLOS HUAMÁN,Laptop,3,$ 875.99
+PED-00689,2026-01-20,Este,Carlos Huamán,Laptop,10,$ 765.63
+PED-00690,2026-09-02,Norte,CARLOS HUAMÁN,Mouse,2,$ 25.34
+PED-00691,2026-06-20,Oeste,Ana Torres,Teclado,6,$ 45.31
+PED-00692,2026-02-11,Este,Ana Torres,Teclado,7,$ 46.45
+PED-00693,2026-12-23,Norte  ,Carlos Huamán,Teclado,12,$ 42.21
+PED-00694,04/09/2026,Sur  ,Rosa Mamani,Laptop,11,$ 817.31
+PED-00695,2026-08-19,Norte,María Rojas,Audífonos,12,$ 63.60
+PED-00696,2026-04-19,Oeste,Luis Quispe,Laptop,2,$ 771.27
+PED-00697,2026-09-08,Oeste,Luis Quispe,Monitor,1,$ 196.23
+PED-00698,2026-06-07,Norte  ,Rosa Mamani,Laptop,2,$ 904.03
+PED-00699,2026-02-28,Sur,Carlos Huamán,Laptop,6,$ 902.96
+PED-00700,2026-06-16,Sur  ,Luis Quispe,Mouse,1,$ 25.47
+PED-00701,2026-02-02,Sur  ,María Rojas,Teclado,9,$ 41.99
+PED-00702,10/25/2026,Norte  ,Ana Torres,Monitor,8,$ 192.39
+PED-00703,2026-04-02,Este  ,Carlos Huamán,Laptop,12,$ 786.57
+PED-00704,2026-11-24,Oeste  ,Luis Quispe,Monitor,10,$ 218.05
+PED-00705,2026-04-03,Norte  ,Ana Torres,Audífonos,9,$ 66.30
+PED-00706,2026-09-29,Este,Luis Quispe,Laptop,5,$ 774.02
+PED-00707,2026-03-18,Oeste  ,Ana Torres,Laptop,1,$ 874.63
+PED-00708,2026-04-18,Este  ,ANA TORRES,Teclado,9,$ 42.08
+PED-00709,2026-09-06,Norte,Rosa Mamani,Laptop,10,$ 820.42
+PED-00710,2026-12-13,Sur,Ana Torres,Monitor,4,$ 219.99
+PED-00711,2026-07-12,Norte  ,Ana Torres,Monitor,7,$ 195.09
+PED-00712,2026-08-21,Este,Luis Quispe,Audífonos,11,$ 68.02
+PED-00713,2026-04-14,Norte,Ana Torres,Teclado,8,$ 44.63
+PED-00714,2026-06-25,Este,Rosa Mamani,Monitor,3,$ 213.28
+PED-00715,04/28/2026,Oeste,Carlos Huamán,Audífonos,5,$ 63.20
+PED-00716,2026-05-07,Oeste,Rosa Mamani,Mouse,3,$ 27.07
+PED-00717,2026-08-02,Norte  ,Rosa Mamani,Laptop,1,$ 837.37
+PED-00718,2026-09-03,Norte  ,Ana Torres,Mouse,9,$ 26.27
+PED-00719,2026-04-22,Este,Ana Torres,Mouse,1,$ 24.90
+PED-00720,2026-03-24,Norte  ,Luis Quispe,Teclado,12,$ 44.15
+PED-00721,2026-11-17,Norte,María Rojas,Teclado,9,$ 40.79
+PED-00722,2026-05-19,Sur,María Rojas,Mouse,12,$ 27.16
+PED-00723,2026-12-12,Norte,Carlos Huamán,Audífonos,10,$ 63.57
+PED-00724,2026-03-31,Norte,María Rojas,Teclado,4,$ 45.36
+PED-00725,2026-10-25,Sur,María Rojas,Mouse,9,$ 25.90
+PED-00726,01/28/2026,Este  ,Rosa Mamani,Teclado,2,$ 44.73
+PED-00727,2026-12-14,Este  ,Ana Torres,Audífonos,4,$ 75.49
+PED-00728,02/14/2026,Sur  ,Ana Torres,Mouse,2,$ 23.32
+PED-00729,2026-12-23,Sur,Ana Torres,Laptop,5,$ 835.81
+PED-00730,2026-03-09,Oeste  ,Ana Torres,Audífonos,5,$ 65.65
+PED-00731,2026-04-29,Este  ,María Rojas,Laptop,8,$ 865.87
+PED-00732,2026-10-08,Este,María Rojas,Audífonos,3,$ 74.05
+PED-00733,2026-09-05,Este,María Rojas,Monitor,8,$ 229.16
+PED-00734,2026-03-24,Este,Luis Quispe,Audífonos,3,$ 66.33
+PED-00735,2026-06-12,Oeste  ,Luis Quispe,Laptop,9,$ 885.21
+PED-00736,2026-06-26,Oeste,Ana Torres,Teclado,1,$ 44.14
+PED-00737,2026-03-16,Este,ROSA MAMANI,Mouse,9,$ 24.16
+PED-00738,2026-08-31,Sur  ,Ana Torres,Teclado,12,$ 44.81
+PED-00739,2026-03-13,Norte  ,ROSA MAMANI,Laptop,4,$ 840.82
+PED-00740,06/17/2026,Sur,María Rojas,Laptop,4,$ 768.83
+PED-00741,2026-08-17,Norte  ,María Rojas,Audífonos,10,$ 71.47
+PED-00742,2026-12-08,Sur  ,María Rojas,Laptop,1,$ 813.39
+PED-00743,2026-06-07,Norte,Carlos Huamán,Teclado,abc,$ 49.43
+PED-00744,2026-05-28,Oeste  ,Rosa Mamani,Mouse,10,$ 22.93
+PED-00745,2026-06-05,Este,Rosa Mamani,Monitor,7,$ 192.71
+PED-00746,2026-11-24,Oeste,Rosa Mamani,Mouse,3,$ 23.50
+PED-00747,2026-05-29,Norte  ,María Rojas,Mouse,8,$ 25.30
+PED-00748,04/25/2026,Norte,Carlos Huamán,Mouse,2,$ 25.77
+PED-00749,2026-08-02,Sur,María Rojas,Teclado,8,$ 49.45
+PED-00750,2026-11-03,Oeste  ,Carlos Huamán,Laptop,12,$ 904.11
+PED-00751,2026-09-20,Norte  ,Ana Torres,Teclado,3,$ 43.38
+PED-00752,2026-07-02,Este  ,María Rojas,Monitor,1,$ 201.17
+PED-00753,2026-11-24,Sur,Rosa Mamani,Audífonos,3,$ 70.61
+PED-00754,2026-12-17,Este  ,ROSA MAMANI,Teclado,6,$ 47.91
+PED-00755,2026-03-12,Este  ,Luis Quispe,Laptop,2,$ 802.04
+PED-00756,2026-04-24,Norte  ,Ana Torres,Audífonos,2,$ 74.46
+PED-00757,2026-09-03,Este,Rosa Mamani,Laptop,9,$ 894.81
+PED-00758,2026-03-30,Norte,Luis Quispe,Teclado,12,$ 42.54
+PED-00759,2026-04-18,Norte  ,Ana Torres,Monitor,2,$ 189.79
+PED-00760,08/09/2026,Norte,Rosa Mamani,Mouse,10,$ 22.80
+PED-00761,05/10/2026,Este,Ana Torres,Laptop,10,$ 799.92
+PED-00762,2026-04-05,Norte,María Rojas,Monitor,10,$ 203.61
+PED-00763,2026-09-14,Sur,ROSA MAMANI,Monitor,1,$ 211.21
+PED-00764,2026-05-25,Norte,Rosa Mamani,Monitor,12,$ 208.94
+PED-00765,2026-04-05,Norte,Carlos Huamán,Audífonos,7,$ 66.00
+PED-00766,2026-07-28,Este,Rosa Mamani,Monitor,3,$ 209.82
+PED-00767,2026-12-27,Norte,Ana Torres,Teclado,7,$ 43.05
+PED-00768,2026-06-09,Oeste,María Rojas,Audífonos,7,$ 65.64
+PED-00769,2026-09-01,Este,CARLOS HUAMÁN,Laptop,11,$ 782.88
+PED-00770,2026-09-25,Norte,Carlos Huamán,Mouse,12,$ 25.45
+PED-00771,03/28/2026,Sur  ,Carlos Huamán,Laptop,2,$ 804.59
+PED-00772,2026-09-13,Este  ,Rosa Mamani,Mouse,7,$ 27.44
+PED-00773,2026-05-23,Oeste,Carlos Huamán,Audífonos,8,$ 66.23
+PED-00774,01/16/2026,Norte,Ana Torres,Monitor,3,$ 205.07
+PED-00775,2026-03-20,Norte,Rosa Mamani,Teclado,8,$ 47.63
+PED-00776,2026-05-31,Oeste  ,Rosa Mamani,Monitor,9,$ 189.74
+PED-00777,2026-08-09,Norte  ,Carlos Huamán,Laptop,8,$ 843.14
+PED-00778,2026-04-01,Este,Luis Quispe,Laptop,5,$ 886.67
+PED-00779,2026-02-26,Oeste  ,Luis Quispe,Mouse,9,$ 22.78
+PED-00780,2026-09-11,Oeste  ,María Rojas,Teclado,6,$ 41.05
+PED-00781,2026-01-24,Este  ,Rosa Mamani,Audífonos,1,$ 73.71
+PED-00782,07/14/2026,Este  ,Ana Torres,Teclado,11,$ 42.70
+PED-00783,2026-11-28,Norte,Ana Torres,Monitor,6,$ 196.13
+PED-00784,06/16/2026,Oeste  ,Carlos Huamán,Audífonos,10,$ 63.31
+PED-00785,2026-07-13,Este,Ana Torres,Teclado,12,$ 46.58
+PED-00786,2026-09-12,Este,María Rojas,Teclado,7,$ 42.32
+PED-00787,2026-10-02,Este,Rosa Mamani,Laptop,7,$ 901.78
+PED-00788,2026-02-17,Norte  ,Rosa Mamani,Audífonos,9,$ 69.65
+PED-00789,2026-06-27,Este  ,Rosa Mamani,Monitor,6,$ 197.40
+PED-00790,2026-05-09,Oeste,Rosa Mamani,Mouse,3,$ 25.38
+PED-00791,2026-12-05,Oeste  ,Rosa Mamani,Monitor,10,$ 224.82
+PED-00792,2026-10-17,Norte,Luis Quispe,Mouse,4,$ 23.25
+PED-00793,2026-08-11,Norte,María Rojas,Teclado,5,$ 46.31
+PED-00794,2026-12-18,Oeste,Luis Quispe,Teclado,1,$ 42.71
+PED-00795,2026-08-26,Oeste  ,Ana Torres,Teclado,4,$ 41.93
+PED-00796,2026-01-15,Este,Ana Torres,Monitor,12,$ 209.41
+PED-00797,2026-01-29,Norte  ,Ana Torres,Laptop,7,$ 917.45
+PED-00798,2026-07-23,Sur,Rosa Mamani,Laptop,2,$ 853.73
+PED-00799,2026-09-26,Norte,María Rojas,Audífonos,6,$ 74.65
+PED-00800,2026-05-01,Sur,Luis Quispe,Mouse,5,$ 24.70
+PED-00801,10/29/2026,Este,Carlos Huamán,Teclado,8,$ 46.64
+PED-00802,2026-03-16,Este  ,ROSA MAMANI,Teclado,1,$ 48.07
+PED-00803,2026-12-20,Sur  ,María Rojas,Laptop,11,$ 927.94
+PED-00804,2026-12-17,Sur  ,Carlos Huamán,Teclado,5,$ 43.21
+PED-00805,2026-06-02,Sur  ,Carlos Huamán,Monitor,1,$ 200.51
+PED-00806,2026-09-09,Oeste  ,Ana Torres,Laptop,3,$ 883.74
+PED-00807,2026-02-03,Este  ,Ana Torres,Audífonos,11,$ 71.98
+PED-00808,2026-11-25,Oeste,María Rojas,Mouse,10,$ 22.91
+PED-00809,2026-05-08,Sur  ,María Rojas,Monitor,8,$ 209.09
+PED-00810,2026-05-14,Este  ,Carlos Huamán,Monitor,6,$ 196.64
+PED-00811,2026-10-20,Norte,Carlos Huamán,Mouse,4,$ 23.81
+PED-00812,2026-01-26,Oeste  ,María Rojas,Monitor,3,$ 228.78
+PED-00813,2026-01-08,Oeste  ,Carlos Huamán,Laptop,2,$ 803.16
+PED-00814,2026-04-08,Este  ,Carlos Huamán,Monitor,3,$ 207.11
+PED-00815,2026-11-04,Este,Carlos Huamán,Monitor,3,$ 190.21
+PED-00816,2026-05-01,Sur  ,Carlos Huamán,Teclado,2,$ 40.59
+PED-00817,2026-06-15,Oeste,Carlos Huamán,Monitor,12,$ 214.08
+PED-00818,2026-02-18,Norte  ,Carlos Huamán,Laptop,6,$ 934.45
+PED-00819,2026-12-30,Norte,Rosa Mamani,Audífonos,7,$ 67.24
+PED-00820,2026-12-10,Norte,Rosa Mamani,Mouse,8,$ 27.15
+PED-00821,03/09/2026,Oeste,María Rojas,Mouse,1,$ 27.39
+PED-00822,2026-05-24,Oeste  ,María Rojas,Mouse,10,$ 26.65
+PED-00823,2026-09-22,Sur  ,Carlos Huamán,Teclado,3,$ 45.50
+PED-00824,2026-01-28,Norte,Carlos Huamán,Mouse,5,$ 23.32
+PED-00825,2026-08-12,Oeste,Rosa Mamani,Mouse,8,$ 24.79
+PED-00826,2026-03-17,Norte,Luis Quispe,Laptop,3,$ 892.49
+PED-00827,2026-10-16,Sur,Rosa Mamani,Teclado,3,$ 44.25
+PED-00828,2026-05-07,Norte  ,ANA TORRES,Laptop,7,$ 828.50
+PED-00829,2026-06-15,Norte  ,Carlos Huamán,Laptop,8,$ 871.82
+PED-00830,2026-11-01,Este,Carlos Huamán,Teclado,6,$ 49.03
+PED-00831,2026-03-08,Norte  ,Ana Torres,Audífonos,12,$ 63.99
+PED-00832,07/15/2026,Este,Carlos Huamán,Audífonos,2,$ 63.29
+PED-00833,2026-03-25,Oeste  ,Luis Quispe,Monitor,2,$ 201.54
+PED-00834,2026-06-08,Sur  ,María Rojas,Mouse,9,$ 23.50
+PED-00835,2026-07-18,Oeste,María Rojas,Mouse,10,$ 23.43
+PED-00836,02/17/2026,Este  ,Luis Quispe,Mouse,8,$ 25.14
+PED-00837,2026-02-12,Oeste,Carlos Huamán,Audífonos,5,$ 65.08
+PED-00838,2026-12-17,Sur  ,Ana Torres,Monitor,9,$ 192.21
+PED-00839,2026-09-20,Oeste  ,ROSA MAMANI,Laptop,5,$ 825.43
+PED-00840,2026-02-11,Norte,Carlos Huamán,Audífonos,3,$ 74.01
+PED-00841,01/24/2026,Este  ,Carlos Huamán,Mouse,11,$ 24.75
+PED-00842,2026-06-24,Sur,Rosa Mamani,Teclado,5,$ 48.34
+PED-00843,2026-08-11,Norte  ,Luis Quispe,Laptop,11,$ 846.11
+PED-00844,2026-12-03,Oeste  ,Rosa Mamani,Mouse,6,$ 25.95
+PED-00845,06/04/2026,Sur,Ana Torres,Mouse,12,$ 27.35
+PED-00846,2026-04-18,Sur,Rosa Mamani,Laptop,4,$ 779.64
+PED-00847,2026-03-17,Norte,Luis Quispe,Mouse,12,$ 26.01
+PED-00848,08/30/2026,Oeste,Rosa Mamani,Mouse,7,$ 22.75
+PED-00849,2026-02-22,Oeste  ,Rosa Mamani,Laptop,10,$ 889.28
+PED-00850,2026-01-19,Oeste  ,Ana Torres,Teclado,9,$ 40.67
+PED-00851,2026-06-11,Este  ,Ana Torres,Audífonos,8,$ 71.72
+PED-00852,2026-08-18,Norte,Luis Quispe,Teclado,8,$ 43.59
+PED-00853,2026-09-17,Este  ,María Rojas,Monitor,12,$ 218.88
+PED-00854,2026-12-11,Este  ,Luis Quispe,Mouse,10,$ 23.54
+PED-00855,2026-12-08,Sur,Carlos Huamán,Laptop,2,$ 899.89
+PED-00856,2026-06-05,Norte,María Rojas,Mouse,6,$ 25.88
+PED-00857,09/15/2026,Norte  ,Rosa Mamani,Monitor,4,$ 194.07
+PED-00858,2026-09-07,Este  ,Rosa Mamani,Monitor,5,$ 226.65
+PED-00859,2026-11-06,Norte  ,Ana Torres,Audífonos,2,$ 73.94
+PED-00860,2026-02-22,Norte,Ana Torres,Audífonos,4,$ 75.75
+PED-00861,2026-05-30,Oeste,María Rojas,Monitor,6,$ 223.40
+PED-00862,2026-04-14,Oeste,Carlos Huamán,Laptop,6,$ 813.75
+PED-00863,2026-02-13,Oeste  ,Luis Quispe,Monitor,3,$ 220.63
+PED-00864,2026-08-04,Sur  ,Carlos Huamán,Audífonos,8,$ 76.33
+PED-00865,2026-12-16,Norte  ,Ana Torres,Audífonos,12,$ 74.29
+PED-00866,2026-02-13,Oeste,Carlos Huamán,Laptop,1,$ 877.23
+PED-00867,10/22/2026,Este  ,Rosa Mamani,Monitor,5,$ 219.31
+PED-00868,06/26/2026,Este,Carlos Huamán,Teclado,11,$ 42.35
+PED-00869,2026-11-16,Oeste  ,Carlos Huamán,Audífonos,4,$ 75.33
+PED-00870,2026-01-19,Oeste,Rosa Mamani,Laptop,5,$ 801.33
+PED-00871,2026-10-10,Este,ROSA MAMANI,Audífonos,10,$ 66.62
+PED-00872,2026-08-05,Norte,María Rojas,Teclado,11,$ 45.07
+PED-00873,2026-01-25,Norte  ,Ana Torres,Laptop,8,$ 822.63
+PED-00874,2026-10-25,Sur  ,Rosa Mamani,Monitor,11,$ 194.88
+PED-00875,2026-09-24,Norte  ,Luis Quispe,Mouse,6,$ 24.77
+PED-00876,2026-12-31,Oeste,CARLOS HUAMÁN,Monitor,3,$ 209.00
+PED-00877,2026-02-09,Oeste  ,Rosa Mamani,Mouse,8,$ 25.68
+PED-00878,2026-12-19,Oeste  ,Luis Quispe,Mouse,9,$ 23.14
+PED-00879,2026-03-08,Norte,Ana Torres,Mouse,12,$ 23.28
+PED-00880,2026-07-09,Norte  ,María Rojas,Audífonos,10,$ 67.05
+PED-00881,2026-03-20,Este  ,Carlos Huamán,Audífonos,1,$ 74.08
+PED-00882,2026-10-29,Este  ,Carlos Huamán,Monitor,1,$ 194.14
+PED-00883,2026-02-04,Oeste  ,Rosa Mamani,Teclado,8,$ 48.60
+PED-00884,2026-09-01,Sur,Carlos Huamán,Mouse,8,$ 25.84
+PED-00885,06/16/2026,Oeste  ,Carlos Huamán,Monitor,6,$ 211.72
+PED-00886,2026-05-23,Sur,María Rojas,Mouse,9,$ 25.73
+PED-00887,2026-02-13,Norte,Rosa Mamani,Audífonos,1,$ 64.68
+PED-00888,2026-04-03,Este,Rosa Mamani,Audífonos,8,$ 64.19
+PED-00889,2026-11-07,Norte  ,Ana Torres,Audífonos,6,$ 69.12
+PED-00890,2026-01-13,Este  ,Ana Torres,Mouse,2,$ 25.21
+PED-00891,2026-03-15,Norte,Carlos Huamán,Teclado,11,$ 42.02
+PED-00892,2026-06-16,Norte  ,María Rojas,Audífonos,3,$ 68.78
+PED-00893,2026-05-13,Norte,Rosa Mamani,Teclado,10,$ 42.63
+PED-00894,2026-09-16,Norte  ,CARLOS HUAMÁN,Audífonos,9,$ 68.70
+PED-00895,2026-01-15,Sur,Rosa Mamani,Mouse,11,$ 23.01
+PED-00896,2026-11-30,Este  ,Rosa Mamani,Audífonos,4,$ 73.96
+PED-00897,2026-07-11,Sur,Carlos Huamán,Monitor,9,$ 207.97
+PED-00898,2026-08-26,Este,CARLOS HUAMÁN,Laptop,5,$ 866.64
+PED-00899,2026-06-29,Sur  ,ROSA MAMANI,Mouse,10,$ 22.85
+PED-00900,2026-07-22,Sur  ,Luis Quispe,Laptop,10,$ 850.82
+PED-00901,2026-12-16,Este  ,María Rojas,Teclado,6,$ 42.40
+PED-00902,06/18/2026,Sur,Ana Torres,Audífonos,1,$ 72.42
+PED-00903,2026-10-12,Oeste  ,Ana Torres,Mouse,9,$ 22.65
+PED-00904,2026-12-11,Oeste  ,Ana Torres,Mouse,2,$ 24.81
+PED-00905,08/16/2026,Norte  ,María Rojas,Monitor,4,$ 192.78
+PED-00906,2026-11-17,Sur,María Rojas,Audífonos,1,$ 66.93
+PED-00907,04/18/2026,Oeste,Rosa Mamani,Audífonos,9,$ 69.92
+PED-00908,2026-04-10,Sur,Ana Torres,Audífonos,3,$ 66.63
+PED-00909,2026-04-27,Este,Ana Torres,Audífonos,12,$ 72.49
+PED-00910,2026-05-10,Oeste,Ana Torres,Audífonos,6,$ 69.06
+PED-00911,2026-05-21,Oeste  ,Ana Torres,Mouse,12,$ 23.62
+PED-00912,2026-08-04,Este,María Rojas,Teclado,2,$ 48.42
+PED-00913,2026-04-26,Oeste,Luis Quispe,Laptop,3,$ 820.97
+PED-00914,2026-11-17,Norte  ,Ana Torres,Laptop,10,$ 900.53
+PED-00915,2026-05-09,Oeste,Ana Torres,Teclado,6,$ 45.18
+PED-00916,2026-02-07,Oeste,Rosa Mamani,Monitor,2,$ 192.59
+PED-00917,2026-01-18,Norte,CARLOS HUAMÁN,Laptop,1,$ 816.25
+PED-00918,2026-02-03,Norte,Carlos Huamán,Mouse,7,$ 22.98
+PED-00919,2026-04-30,Norte  ,Carlos Huamán,Mouse,10,$ 25.60
+PED-00920,2026-11-30,Norte  ,Rosa Mamani,Teclado,4,$ 41.47
+PED-00921,2026-11-01,Sur,María Rojas,Laptop,6,$ 836.57
+PED-00922,2026-08-16,Sur,MARÍA ROJAS,Audífonos,10,$ 69.10
+PED-00923,2026-06-09,Sur,Rosa Mamani,Teclado,6,$ 43.12
+PED-00924,2026-09-23,Sur,Rosa Mamani,Laptop,1,$ 836.75
+PED-00925,2026-04-13,Sur,Carlos Huamán,Monitor,12,$ 218.06
+PED-00926,2026-11-04,Este  ,Luis Quispe,Mouse,2,$ 24.77
+PED-00927,2026-09-11,Norte,Carlos Huamán,Laptop,10,$ 801.23
+PED-00928,2026-06-19,Oeste,Ana Torres,Mouse,6,$ 22.55
+PED-00929,2026-01-16,Sur  ,Rosa Mamani,Teclado,6,$ 40.90
+PED-00930,2026-04-12,Sur,Luis Quispe,Laptop,6,$ 909.08
+PED-00931,2026-04-02,Sur  ,Ana Torres,Monitor,11,$ 194.76
+PED-00932,2026-06-23,Este  ,María Rojas,Laptop,11,$ 794.13
+PED-00933,2026-11-16,Norte,Luis Quispe,Audífonos,4,$ 65.68
+PED-00934,2026-12-22,Oeste,Rosa Mamani,Mouse,10,$ 23.45
+PED-00935,2026-05-31,Este,MARÍA ROJAS,Audífonos,3,$ 74.92
+PED-00936,2026-09-08,Norte  ,Rosa Mamani,Audífonos,2,$ 65.34
+PED-00937,2026-11-27,Este  ,Luis Quispe,Mouse,6,$ 26.06
+PED-00938,2026-12-22,Oeste  ,Carlos Huamán,Audífonos,11,$ 75.90
+PED-00939,11/29/2026,Sur,Luis Quispe,Audífonos,7,$ 66.06
+PED-00940,2026-07-13,Este  ,Luis Quispe,Mouse,2,$ 23.98
+PED-00941,2026-06-30,Norte  ,María Rojas,Audífonos,7,$ 69.32
+PED-00942,2026-07-29,Oeste  ,Ana Torres,Mouse,3,$ 24.71
+PED-00943,11/27/2026,Norte  ,Rosa Mamani,Teclado,9,$ 46.29
+PED-00944,04/27/2026,Norte  ,LUIS QUISPE,Teclado,6,$ 42.27
+PED-00945,2026-05-09,Este,Luis Quispe,Teclado,12,$ 47.16
+PED-00946,2026-01-05,Este  ,Carlos Huamán,Teclado,7,$ 47.90
+PED-00947,2026-08-30,Sur  ,Luis Quispe,Laptop,8,$ 804.73
+PED-00948,2026-10-10,Oeste  ,María Rojas,Audífonos,4,$ 69.00
+PED-00949,2026-04-18,Norte  ,Luis Quispe,Mouse,5,$ 27.22
+PED-00950,2026-09-13,Este  ,Carlos Huamán,Laptop,11,$ 892.95
+PED-00951,2026-06-03,Norte,Luis Quispe,Audífonos,6,$ 70.95
+PED-00952,2026-11-08,Oeste  ,Carlos Huamán,Audífonos,2,$ 70.48
+PED-00953,2026-09-01,Oeste  ,ANA TORRES,Monitor,11,$ 212.22
+PED-00954,2026-12-19,Norte,Carlos Huamán,Laptop,5,$ 800.00
+PED-00955,2026-12-04,Oeste,Ana Torres,Teclado,3,$ 43.44
+PED-00956,2026-07-20,Norte,Carlos Huamán,Mouse,12,$ 22.84
+PED-00957,2026-03-08,Este  ,Carlos Huamán,Monitor,3,$ 214.36
+PED-00958,2026-10-28,Oeste  ,Luis Quispe,Teclado,8,$ 41.08
+PED-00959,2026-11-06,Este  ,Rosa Mamani,Mouse,1,$ 26.19
+PED-00960,2026-11-27,Oeste  ,María Rojas,Teclado,7,$ 46.02
+PED-00961,2026-08-01,Oeste  ,Luis Quispe,Monitor,12,$ 212.88
+PED-00962,2026-12-24,Sur,Rosa Mamani,Mouse,5,$ 25.83
+PED-00963,2026-12-24,Sur  ,Rosa Mamani,Laptop,2,$ 934.20
+PED-00964,2026-02-23,Este  ,María Rojas,Laptop,4,$ 851.03
+PED-00965,01/14/2026,Oeste  ,Carlos Huamán,Mouse,4,$ 24.48
+PED-00966,2026-05-09,Sur  ,Carlos Huamán,Laptop,8,$ 843.43
+PED-00967,2026-10-08,Oeste,María Rojas,Laptop,3,$ 794.00
+PED-00968,2026-11-07,Este,Carlos Huamán,Laptop,3,$ 778.19
+PED-00969,2026-12-13,Oeste  ,Ana Torres,Laptop,11,$ 855.49
+PED-00970,12/23/2026,Norte  ,Carlos Huamán,Mouse,1,$ 25.49
+PED-00971,2026-07-13,Sur  ,Luis Quispe,Laptop,2,$ 767.73
+PED-00972,2026-01-08,Sur,Ana Torres,Laptop,11,$ 793.54
+PED-00973,2026-01-23,Norte  ,Luis Quispe,Monitor,10,$ 197.70
+PED-00974,2026-07-22,Norte,María Rojas,Audífonos,6,$ 65.43
+PED-00975,2026-12-01,Oeste,Ana Torres,Mouse,11,$ 26.58
+PED-00976,07/08/2026,Sur  ,Rosa Mamani,Audífonos,8,$ 76.76
+PED-00977,2026-12-31,Sur  ,Rosa Mamani,Laptop,6,$ 931.84
+PED-00978,2026-12-14,Sur  ,María Rojas,Mouse,11,$ 24.91
+PED-00979,2026-01-10,Oeste  ,Luis Quispe,Teclado,9,$ 45.79
+PED-00980,04/30/2026,Norte  ,Carlos Huamán,Laptop,4,$ 870.36
+PED-00981,2026-03-12,Este,Luis Quispe,Laptop,11,$ 771.44
+PED-00982,2026-08-16,Este,Ana Torres,Audífonos,9,$ 74.08
+PED-00983,2026-11-28,Norte,María Rojas,Mouse,6,$ 23.71
+PED-00984,2026-01-28,Sur,Carlos Huamán,Audífonos,9,$ 67.50
+PED-00985,11/19/2026,Oeste,Ana Torres,Mouse,11,$ 27.46
+PED-00986,03/06/2026,Sur,Carlos Huamán,Monitor,12,$ 208.62
+PED-00987,2026-04-12,Sur,Rosa Mamani,Monitor,8,$ 229.64
+PED-00988,2026-05-20,Oeste,María Rojas,Monitor,7,$ 204.86
+PED-00989,2026-08-14,Oeste,Carlos Huamán,Mouse,1,$ 26.31
+PED-00990,2026-02-12,Este,Luis Quispe,Mouse,5,$ 24.40
+PED-00991,2026-08-21,Oeste,Carlos Huamán,Teclado,4,$ 41.89
+PED-00992,01/03/2026,Este  ,Carlos Huamán,Monitor,7,$ 229.76
+PED-00993,2026-07-16,Norte  ,Ana Torres,Teclado,7,$ 48.89
+PED-00994,2026-04-10,Este  ,Carlos Huamán,Monitor,11,$ 217.92
+PED-00995,2026-11-30,Oeste,Ana Torres,Laptop,6,$ 872.26
+PED-00996,2026-12-24,Sur  ,Luis Quispe,Laptop,5,$ 807.06
+PED-00997,2026-12-06,Norte,Carlos Huamán,Audífonos,7,$ 72.88
+PED-00998,abc,Oeste,María Rojas,Laptop,12,$ 816.38
+PED-00999,2026-12-04,Este  ,Ana Torres,Audífonos,2,$ 71.91
+PED-01000,2026-03-15,Sur  ,Ana Torres,Teclado,3,$ 47.85
+PED-01001,02/19/2026,Oeste  ,Carlos Huamán,Laptop,3,$ 794.99
+PED-01002,2026-12-27,Oeste,Ana Torres,Monitor,8,$ 212.82
+PED-01003,2026-04-06,Sur,Carlos Huamán,Monitor,8,$ 215.33
+PED-01004,2026-02-25,Sur,Carlos Huamán,Audífonos,2,$ 66.87
+PED-01005,2026-01-16,Oeste  ,Ana Torres,Teclado,1,$ 41.05
+PED-01006,2026-12-07,Norte,Ana Torres,Laptop,7,$ 867.51
+PED-01007,2026-09-06,Este  ,María Rojas,Teclado,6,$ 47.85
+PED-01008,2026-12-07,Norte  ,Ana Torres,Teclado,1,$ 44.61
+PED-01009,03/13/2026,Norte  ,Luis Quispe,Mouse,6,$ 24.76
+PED-01010,2026-09-21,Sur,María Rojas,Mouse,1,$ 25.67
+PED-01011,2026-06-16,Sur  ,Rosa Mamani,Laptop,2,$ 824.22
+PED-01012,2026-12-04,Norte  ,Luis Quispe,Mouse,12,$ 23.22
+PED-01013,2026-10-20,Norte,Ana Torres,Audífonos,5,$ 74.65
+PED-01014,2026-08-28,Oeste,Rosa Mamani,Audífonos,4,$ 66.41
+PED-01015,2026-12-04,Norte  ,Ana Torres,Monitor,3,$ 228.02
+PED-01016,2026-07-16,Sur  ,Ana Torres,Teclado,11,$ 41.72
+PED-01017,2026-11-21,Norte  ,Rosa Mamani,Audífonos,10,$ 63.91
+PED-01018,2026-07-13,Oeste  ,Luis Quispe,Teclado,5,$ 41.54
+PED-01019,02/27/2026,Sur,Luis Quispe,Laptop,6,$ 927.19
+PED-01020,2026-01-01,Sur  ,María Rojas,Audífonos,6,$ 74.17
+PED-01021,2026-09-24,Sur,Rosa Mamani,Monitor,8,$ 202.27
+PED-01022,2026-04-23,Oeste,Luis Quispe,Teclado,12,$ 46.49
+PED-01023,2026-11-03,Norte  ,Rosa Mamani,Laptop,8,$ 872.28
+PED-01024,2026-09-11,Oeste,María Rojas,Monitor,3,$ 223.77
+PED-01025,2026-04-26,Norte,Carlos Huamán,Monitor,5,$ 230.34
+PED-01026,2026-01-12,Este  ,María Rojas,Monitor,7,$ 205.42
+PED-01027,2026-05-25,Sur  ,MARÍA ROJAS,Audífonos,10,$ 75.12
+PED-01028,2026-12-30,Sur,Carlos Huamán,Laptop,5,$ 917.53
+PED-01029,2026-04-22,Sur,Rosa Mamani,Monitor,2,$ 217.49
+PED-01030,2026-07-12,Oeste,Ana Torres,Monitor,6,$ 229.91
+PED-01031,2026-01-27,Este  ,Carlos Huamán,Monitor,4,$ 190.43
+PED-01032,2026-07-23,Sur  ,Ana Torres,Monitor,8,$ 225.33
+PED-01033,2026-05-21,Oeste  ,ANA TORRES,Mouse,2,$ 23.11
+PED-01034,04/26/2026,Oeste  ,Ana Torres,Audífonos,10,$ 65.54
+PED-01035,2026-11-27,Este,ANA TORRES,Mouse,12,$ 27.04
+PED-01036,2026-04-05,Norte  ,Rosa Mamani,Audífonos,9,$ 69.84
+PED-01037,2026-10-27,Norte,Ana Torres,Audífonos,3,$ 75.07
+PED-01038,2026-01-03,Este,ROSA MAMANI,Monitor,4,$ 216.41
+PED-01039,2026-10-15,Norte,Rosa Mamani,Laptop,5,$ 826.81
+PED-01040,2026-03-29,Norte,Rosa Mamani,Audífonos,5,$ 72.23
+PED-01041,2026-03-13,Este  ,Rosa Mamani,Mouse,4,$ 25.94
+PED-01042,05/02/2026,Sur  ,Luis Quispe,Laptop,3,$ 867.36
+PED-01043,2026-10-30,Sur  ,MARÍA ROJAS,Monitor,5,$ 205.03
+PED-01044,2026-07-24,Este  ,Luis Quispe,Monitor,9,$ 197.56
+PED-01045,2026-11-21,Sur  ,Rosa Mamani,Teclado,10,$ 41.98
+PED-01046,2026-06-11,Oeste  ,ROSA MAMANI,Monitor,4,$ 192.26
+PED-01047,2026-09-30,Oeste,Ana Torres,Laptop,6,$ 919.57
+PED-01048,2026-03-16,Sur  ,CARLOS HUAMÁN,Teclado,4,$ 43.91
+PED-01049,2026-03-05,Este  ,MARÍA ROJAS,Laptop,12,$ 862.27
+PED-01050,2026-10-10,Norte,Carlos Huamán,Teclado,3,$ 43.61
+PED-01051,2026-10-10,Oeste  ,María Rojas,Audífonos,1,$ 72.61
+PED-01052,2026-12-03,Oeste  ,MARÍA ROJAS,Monitor,12,$ 221.66
+PED-01053,2026-08-03,Sur  ,Carlos Huamán,Audífonos,9,$ 67.02
+PED-01054,2026-09-24,Sur  ,Ana Torres,Mouse,5,$ 24.53
+PED-01055,2026-02-16,Norte,Luis Quispe,Teclado,10,$ 41.02
+PED-01056,2026-10-11,Norte  ,Luis Quispe,Teclado,8,$ 44.98
+PED-01057,2026-12-24,Norte,Ana Torres,Audífonos,12,$ 68.95
+PED-01058,2026-06-26,Norte  ,Rosa Mamani,Audífonos,4,$ 65.45
+PED-01059,2026-03-10,Norte  ,Luis Quispe,Teclado,6,$ 49.23
+PED-01060,2026-12-14,Norte  ,María Rojas,Teclado,5,$ 42.42
+PED-01061,2026-07-21,Este,Rosa Mamani,Audífonos,8,$ 63.80
+PED-01062,2026-11-12,Este  ,María Rojas,Laptop,12,$ 796.65
+PED-01063,2026-01-05,Oeste,ROSA MAMANI,Teclado,3,$ 44.20
+PED-01064,2026-01-04,Este,María Rojas,Mouse,5,$ 24.32
+PED-01065,2026-10-02,Norte  ,Carlos Huamán,Monitor,3,$ 194.87
+PED-01066,2026-01-03,Sur,Ana Torres,Mouse,3,$ 24.47
+PED-01067,2026-01-17,Sur  ,María Rojas,Teclado,2,$ 44.29
+PED-01068,2026-09-11,Sur  ,Carlos Huamán,Audífonos,9,$ 73.16
+PED-01069,2026-03-09,Norte,María Rojas,Mouse,9,$ 22.57
+PED-01070,2026-01-27,Este  ,Ana Torres,Monitor,7,$ 209.17
+PED-01071,-3,Oeste,Rosa Mamani,Teclado,3,$ 42.75
+PED-01072,2026-05-15,Sur  ,Ana Torres,Laptop,12,$ 889.18
+PED-01073,2026-04-03,Sur,Carlos Huamán,Audífonos,1,$ 66.83
+PED-01074,2026-03-16,Sur,Carlos Huamán,Monitor,7,$ 211.05
+PED-01075,2026-04-24,Oeste,Ana Torres,Monitor,5,$ 193.62
+PED-01076,2026-05-24,Oeste,Ana Torres,Teclado,3,$ 40.87
+PED-01077,2026-12-05,Sur  ,Rosa Mamani,Laptop,2,$ 838.25
+PED-01078,2026-09-09,Este,ANA TORRES,Teclado,11,$ 45.47
+PED-01079,2026-06-19,Este  ,María Rojas,Monitor,4,$ 213.54
+PED-01080,2026-02-24,Norte,Luis Quispe,Laptop,4,$ 884.79
+PED-01081,2026-02-08,Este  ,Luis Quispe,Laptop,9,$ 887.53
+PED-01082,2026-03-07,Este  ,Carlos Huamán,Laptop,11,$ 886.95
+PED-01083,2026-02-04,Norte,Luis Quispe,Mouse,5,$ 22.73
+PED-01084,2026-02-01,Sur  ,Rosa Mamani,Audífonos,9,$ 76.60
+PED-01085,2026-08-13,Oeste  ,María Rojas,Monitor,4,$ 196.73
+PED-01086,2026-10-20,Norte  ,Rosa Mamani,Monitor,5,$ 201.74
+PED-01087,2026-06-01,Norte,Rosa Mamani,Monitor,4,$ 201.26
+PED-01088,2026-05-23,Este,Luis Quispe,Monitor,4,$ 211.45
+PED-01089,2026-11-29,Este  ,ROSA MAMANI,Laptop,5,$ 887.75
+PED-01090,2026-11-10,Norte,Luis Quispe,Mouse,12,$ 27.33
+PED-01091,2026-05-12,Norte  ,María Rojas,Monitor,11,$ 215.64
+PED-01092,2026-04-16,Sur  ,Rosa Mamani,Audífonos,11,$ 74.31
+PED-01093,2026-03-21,Oeste  ,Carlos Huamán,Mouse,2,$ 24.98
+PED-01094,2026-04-05,Sur,Luis Quispe,Mouse,11,$ 23.91
+PED-01095,2026-03-25,Oeste,ANA TORRES,Teclado,7,$ 42.71
+PED-01096,2026-02-21,Sur,Carlos Huamán,Mouse,7,$ 22.60
+PED-01097,2026-11-26,Sur,María Rojas,Laptop,3,$ 924.56
+PED-01098,2026-01-07,Norte,María Rojas,Audífonos,12,$ 64.19
+PED-01099,2026-09-03,Oeste,Carlos Huamán,Monitor,3,$ 199.24
+PED-01100,2026-12-21,Norte,Ana Torres,Audífonos,9,$ 67.15
+PED-01101,2026-08-01,Sur,Carlos Huamán,Audífonos,3,$ 67.95
+PED-01102,2026-04-26,Oeste,Ana Torres,Teclado,4,$ 41.42
+PED-01103,07/02/2026,Este,Ana Torres,Teclado,1,$ 45.94
+PED-01104,2026-08-08,Sur  ,María Rojas,Monitor,10,$ 223.34
+PED-01105,2026-02-23,Oeste  ,Ana Torres,Teclado,1,$ 48.26
+PED-01106,2026-12-02,Sur  ,Carlos Huamán,Monitor,2,$ 193.75
+PED-01107,2026-05-23,Este,Carlos Huamán,Mouse,6,$ 24.10
+PED-01108,2026-09-04,Oeste  ,Luis Quispe,Mouse,7,$ 24.59
+PED-01109,2026-10-03,Sur  ,CARLOS HUAMÁN,Mouse,9,$ 25.39
+PED-01110,12/26/2026,Este,Ana Torres,Monitor,6,$ 212.45
+PED-01111,02/26/2026,Este  ,Luis Quispe,Monitor,5,$ 208.34
+PED-01112,2026-08-04,Sur,Ana Torres,Audífonos,12,$ 72.86
+PED-01113,2026-01-14,Oeste  ,ANA TORRES,Mouse,11,$ 25.41
+PED-01114,2026-11-01,Norte,Ana Torres,Mouse,4,$ 22.89
+PED-01115,2026-08-02,Sur  ,Rosa Mamani,Audífonos,12,$ 76.28
+PED-01116,2026-07-30,Oeste,Luis Quispe,Mouse,1,$ 26.91
+PED-01117,2026-11-06,Sur,Carlos Huamán,Laptop,11,$ 926.20
+PED-01118,2026-10-11,Este  ,Carlos Huamán,Mouse,3,$ 23.86
+PED-01119,2026-09-25,Sur,Ana Torres,Laptop,4,$ 831.69
+PED-01120,2026-11-06,Oeste  ,Carlos Huamán,Audífonos,7,$ 65.31
+PED-01121,2026-11-28,Este,María Rojas,Teclado,10,$ 47.51
+PED-01122,2026-01-15,Sur,ROSA MAMANI,Teclado,1,$ 47.31
+PED-01123,2026-04-07,Norte,Rosa Mamani,Teclado,10,$ 40.90
+PED-01124,01/24/2026,Norte  ,MARÍA ROJAS,Mouse,5,$ 27.29
+PED-01125,2026-04-10,Oeste  ,Ana Torres,Audífonos,6,$ 68.70
+PED-01126,2026-02-21,Sur,Carlos Huamán,Audífonos,8,$ 71.21
+PED-01127,2026-05-29,Oeste,Ana Torres,Laptop,12,$ 804.37
+PED-01128,2026-12-15,Sur  ,Luis Quispe,Monitor,6,$ 201.22
+PED-01129,08/09/2026,Oeste,Rosa Mamani,Audífonos,10,$ 64.05
+PED-01130,2026-10-18,Oeste,Luis Quispe,Monitor,5,$ 211.98
+PED-01131,09/13/2026,Este,Luis Quispe,Laptop,2,$ 812.62
+PED-01132,06/30/2026,Sur  ,Carlos Huamán,Teclado,5,$ 47.37
+PED-01133,2026-11-29,Norte  ,MARÍA ROJAS,Mouse,7,$ 24.55
+PED-01134,2026-12-15,Este  ,Carlos Huamán,Audífonos,9,$ 69.30
+PED-01135,2026-11-14,Norte,Rosa Mamani,Laptop,1,$ 791.28
+PED-01136,2026-05-29,Oeste,Carlos Huamán,Laptop,11,$ 780.90
+PED-01137,2026-08-28,Oeste,ANA TORRES,Mouse,7,$ 26.34
+PED-01138,2026-07-25,Este  ,Carlos Huamán,Monitor,4,$ 218.50
+PED-01139,2026-02-28,Norte,Luis Quispe,Mouse,11,$ 23.57
+PED-01140,2026-01-17,Oeste,María Rojas,Audífonos,7,$ 76.70
+PED-01141,2026-01-28,Norte  ,Luis Quispe,Monitor,2,$ 194.95
+PED-01142,07/27/2026,Oeste  ,María Rojas,Teclado,3,$ 47.97
+PED-01143,2026-08-08,Este,Carlos Huamán,Laptop,8,$ 845.83
+PED-01144,2026-12-23,Oeste,Rosa Mamani,Monitor,4,$ 192.27
+PED-01145,2026-11-12,Este,Carlos Huamán,Audífonos,3,$ 69.99
+PED-01146,2026-02-28,Oeste  ,Ana Torres,Teclado,8,$ 48.99
+PED-01147,2026-11-21,Norte,Luis Quispe,Monitor,7,$ 218.25
+PED-01148,2026-11-04,Este,Rosa Mamani,Monitor,1,$ 204.55
+PED-01149,2026-01-09,Este,Carlos Huamán,Teclado,7,$ 44.19
+PED-01150,2026-10-05,Este,Carlos Huamán,Teclado,7,$ 43.86
+PED-01151,2026-11-01,Oeste  ,Carlos Huamán,Audífonos,11,$ 66.97
+PED-01152,2026-02-20,Norte,Rosa Mamani,Audífonos,7,$ 64.45
+PED-01153,10/06/2026,Oeste,Carlos Huamán,Audífonos,4,$ 66.12
+PED-01154,2026-10-10,Sur  ,María Rojas,Mouse,8,$ 24.56
+PED-01155,2026-01-04,Sur  ,María Rojas,Mouse,5,$ 26.69
+PED-01156,2026-12-11,Oeste,LUIS QUISPE,Mouse,6,$ 26.70
+PED-01157,2026-11-04,Sur  ,Carlos Huamán,Audífonos,4,$ 71.63
+PED-01158,2026-01-27,Oeste,Carlos Huamán,Mouse,12,$ 23.37
+PED-01159,2026-09-22,Sur,Luis Quispe,Teclado,9,$ 41.57
+PED-01160,2026-07-20,Este,Luis Quispe,Audífonos,2,$ 64.31
+PED-01161,2026-01-06,Sur,Rosa Mamani,Mouse,2,$ 25.36
+PED-01162,2026-03-08,Este,Luis Quispe,Laptop,5,$ 797.95
+PED-01163,2026-07-13,Norte  ,LUIS QUISPE,Monitor,11,$ 189.97
+PED-01164,2026-02-22,Norte,María Rojas,Audífonos,3,$ 64.30
+PED-01165,2026-07-05,Sur  ,Ana Torres,Mouse,7,$ 22.87
+PED-01166,2026-04-18,Oeste  ,Carlos Huamán,Laptop,3,$ 795.57
+PED-01167,2026-04-02,Norte,María Rojas,Laptop,8,$ 934.14
+PED-01168,10/07/2026,Este,Ana Torres,Audífonos,9,$ 63.32
+PED-01169,2026-03-20,Este,Ana Torres,Audífonos,6,$ 64.94
+PED-01170,2026-12-21,Este  ,Ana Torres,Laptop,6,$ 885.37
+PED-01171,2026-08-28,Oeste  ,Carlos Huamán,Teclado,4,$ 42.75
+PED-01172,2026-12-18,Este  ,Rosa Mamani,Monitor,5,$ 195.96
+PED-01173,2026-09-07,Oeste  ,María Rojas,Monitor,6,$ 215.16
+PED-01174,2026-07-16,Este  ,Ana Torres,Audífonos,8,$ 65.34
+PED-01175,2026-09-19,Oeste  ,Rosa Mamani,Laptop,6,$ 832.71
+PED-01176,2026-04-03,Oeste,Ana Torres,Laptop,4,$ 876.68
+PED-01177,2026-03-16,Norte,Ana Torres,Teclado,12,$ 43.46
+PED-01178,2026-10-18,Sur,Rosa Mamani,Mouse,4,$ 25.14
+PED-01179,2026-10-15,Norte  ,Carlos Huamán,Laptop,6,$ 903.28
+PED-01180,04/11/2026,Oeste  ,MARÍA ROJAS,Monitor,7,$ 194.01
+PED-01181,2026-03-29,Oeste,María Rojas,Mouse,1,$ 25.72
+PED-01182,2026-01-03,Este,Carlos Huamán,Audífonos,1,$ 75.54
+PED-01183,2026-01-21,Norte,Carlos Huamán,Audífonos,12,$ 67.21
+PED-01184,2026-06-27,Este  ,Carlos Huamán,Teclado,5,$ 46.77
+PED-01185,2026-09-10,Norte  ,Ana Torres,Mouse,1,$ 23.62
+PED-01186,2026-03-13,Este  ,Ana Torres,Laptop,4,$ 888.10
+PED-01187,2026-10-03,Norte  ,Ana Torres,Teclado,2,$ 40.93
+PED-01188,2026-02-08,Oeste  ,Luis Quispe,Teclado,10,$ 44.65
+PED-01189,2026-06-13,Oeste  ,Rosa Mamani,Monitor,9,$ 199.10
+PED-01190,2026-12-05,Este  ,Carlos Huamán,Mouse,4,$ 22.96
+PED-01191,12/31/2026,Sur,Ana Torres,Teclado,8,$ 41.04
+PED-01192,2026-12-10,Oeste,María Rojas,Laptop,4,$ 903.38
+PED-01193,2026-09-21,Este  ,Rosa Mamani,Audífonos,2,$ 75.80
+PED-01194,2026-07-06,Oeste,Luis Quispe,Monitor,2,$ 200.67
+PED-01195,2026-12-18,Norte,Ana Torres,Monitor,12,$ 193.63
+PED-01196,2026-08-24,Norte  ,Carlos Huamán,Laptop,6,$ 810.15
+PED-01197,2026-02-13,Sur,Carlos Huamán,Audífonos,9,$ 67.67
+PED-01198,2026-05-20,Norte  ,Carlos Huamán,Mouse,4,$ 23.97
+PED-01199,2026-04-01,Oeste  ,Ana Torres,Mouse,11,$ 23.74
+PED-01200,2026-04-23,Norte  ,Rosa Mamani,Laptop,2,$ 811.83
+PED-01201,2026-12-25,Oeste  ,María Rojas,Audífonos,8,$ 65.88
+PED-01202,2026-06-27,Este,ROSA MAMANI,Monitor,12,$ 215.13
+PED-01203,2026-12-19,Este,María Rojas,Teclado,8,$ 41.78
+PED-01204,2026-12-08,Este,María Rojas,Laptop,2,$ 794.02
+PED-01205,2026-11-01,Oeste,Luis Quispe,Laptop,8,$ 783.60
+PED-01206,2026-10-18,Este,Luis Quispe,Laptop,3,$ 896.79
+PED-01207,2026-06-05,Este  ,María Rojas,Laptop,9,$ 808.75
+PED-01208,2026-05-10,Norte  ,María Rojas,Mouse,9,$ 26.37
+PED-01209,2026-09-05,Norte,Luis Quispe,Audífonos,11,$ 76.92
+PED-01210,09/12/2026,Oeste  ,Ana Torres,Teclado,4,$ 48.79
+PED-01211,2026-11-24,Este  ,Rosa Mamani,Mouse,3,$ 23.83
+PED-01212,2026-06-19,Oeste  ,Ana Torres,Teclado,10,$ 45.18
+PED-01213,2026-11-10,Oeste  ,Ana Torres,Teclado,8,$ 48.85
+PED-01214,2026-08-27,Este,María Rojas,Monitor,2,$ 222.59
+PED-01215,08/21/2026,Este,MARÍA ROJAS,Laptop,1,$ 838.15
+PED-01216,2026-01-26,Este  ,Rosa Mamani,Laptop,11,$ 927.95
+PED-01217,2026-03-21,Este,Luis Quispe,Audífonos,7,$ 71.19
+PED-01218,2026-05-29,Oeste  ,Carlos Huamán,Laptop,7,$ 832.85
+PED-01219,2026-05-14,Este,María Rojas,Laptop,10,$ 788.66
+PED-01220,2026-05-09,Sur  ,María Rojas,Monitor,10,$ 227.94
+PED-01221,2026-10-07,Oeste,Carlos Huamán,Mouse,12,$ 24.07
+PED-01222,2026-08-28,Oeste  ,Carlos Huamán,Teclado,1,$ 48.71
+PED-01223,08/04/2026,Sur  ,Rosa Mamani,Laptop,9,$ 828.43
+PED-01224,2026-10-06,Este,Carlos Huamán,Audífonos,3,$ 68.64
+PED-01225,2026-08-25,Oeste,MARÍA ROJAS,Laptop,11,$ 783.20
+PED-01226,2026-02-19,Oeste  ,Ana Torres,Audífonos,12,$ 71.18
+PED-01227,2026-01-28,Sur  ,Luis Quispe,Audífonos,abc,$ 71.80
+PED-01228,2026-09-06,Sur,LUIS QUISPE,Laptop,10,$ 914.58
+PED-01229,2026-02-19,Norte  ,ROSA MAMANI,Audífonos,8,$ 68.47
+PED-01230,2026-06-03,Sur,Rosa Mamani,Laptop,5,$ 904.69
+PED-01231,2026-12-03,Oeste,Luis Quispe,Mouse,3,$ 26.59
+PED-01232,2026-03-29,Sur  ,María Rojas,Monitor,11,$ 193.20
+PED-01233,2026-09-10,Este  ,Ana Torres,Audífonos,8,$ 68.84
+PED-01234,03/17/2026,Oeste,Ana Torres,Mouse,10,$ 24.01
+PED-01235,08/16/2026,Este,Carlos Huamán,Audífonos,5,$ 63.13
+PED-01236,2026-07-03,Sur  ,,Monitor,7,$ 210.55
+PED-01237,2026-12-02,Este  ,Luis Quispe,Monitor,5,$ 221.97
+PED-01238,07/21/2026,Oeste  ,Rosa Mamani,Teclado,11,$ 42.12
+PED-01239,2026-12-04,Sur  ,Rosa Mamani,Audífonos,6,$ 71.18
+PED-01240,02/04/2026,Sur,ANA TORRES,Mouse,8,$ 27.17
+PED-01241,2026-06-15,Sur,Luis Quispe,Mouse,12,$ 26.96
+PED-01242,02/02/2026,Este,ANA TORRES,Mouse,8,$ 26.32
+PED-01243,2026-11-20,Sur  ,Carlos Huamán,Audífonos,7,$ 64.87
+PED-01244,2026-10-12,Este  ,María Rojas,Audífonos,4,$ 65.82
+PED-01245,2026-08-11,Sur,Ana Torres,Monitor,4,$ 190.40
+PED-01246,2026-01-03,Oeste,Rosa Mamani,Monitor,8,$ 196.99
+PED-01247,2026-10-20,Este  ,Rosa Mamani,Monitor,3,$ 222.67
+PED-01248,2026-08-07,Norte,Rosa Mamani,Mouse,5,$ 23.00
+PED-01249,04/29/2026,Este,María Rojas,Mouse,5,$ 24.45
+PED-01250,2026-02-04,Sur  ,ROSA MAMANI,Teclado,4,$ 48.18
+PED-01251,2026-09-14,Norte,María Rojas,Audífonos,11,$ 63.42
+PED-01252,2026-08-04,Este,Rosa Mamani,Teclado,12,$ 43.47
+PED-01253,2026-05-01,Norte  ,Carlos Huamán,Laptop,10,$ 890.68
+PED-01254,2026-10-10,Sur  ,Ana Torres,Laptop,1,$ 849.42
+PED-01255,2026-11-29,Oeste  ,Luis Quispe,Monitor,1,$ 228.11
+PED-01256,2026-04-11,Oeste,Ana Torres,Laptop,7,$ 895.17
+PED-01257,2026-08-09,Sur,Rosa Mamani,Monitor,6,$ 203.78
+PED-01258,2026-08-12,Sur,ANA TORRES,Teclado,4,$ 44.22
+PED-01259,10/18/2026,Norte,Ana Torres,Audífonos,1,$ 64.77
+PED-01260,05/25/2026,Este,Luis Quispe,Monitor,10,$ 205.71
+PED-01261,12/03/2026,Este,María Rojas,Laptop,4,$ 840.40
+PED-01262,2026-07-07,Este,María Rojas,Teclado,6,$ 46.78
+PED-01263,02/23/2026,Oeste  ,Luis Quispe,Audífonos,3,$ 74.78
+PED-01264,2026-04-29,Sur,Luis Quispe,Audífonos,1,$ 76.69
+PED-01265,2026-11-29,Norte,Ana Torres,Mouse,5,$ 23.89
+PED-01266,2026-06-03,Norte,Rosa Mamani,Mouse,7,$ 24.98
+PED-01267,2026-07-16,Sur,Carlos Huamán,Mouse,9,$ 22.76
+PED-01268,2026-01-17,Este,María Rojas,Teclado,5,$ 47.79
+PED-01269,2026-04-21,Este  ,Ana Torres,Audífonos,2,$ 70.75
+PED-01270,2026-10-01,Este,Carlos Huamán,Teclado,12,$ 49.43
+PED-01271,2026-03-09,Este  ,LUIS QUISPE,Monitor,9,$ 201.42
+PED-01272,07/22/2026,Este  ,María Rojas,Audífonos,11,$ 74.34
+PED-01273,2026-01-07,Este  ,Carlos Huamán,Audífonos,8,$ 63.24
+PED-01274,08/27/2026,Este  ,Rosa Mamani,Laptop,4,$ 834.46
+PED-01275,2026-02-10,Este,María Rojas,Audífonos,5,$ 66.63
+PED-01276,2026-03-07,Sur,Ana Torres,Mouse,4,$ 23.07
+PED-01277,2026-04-05,Oeste  ,LUIS QUISPE,Laptop,1,$ 926.79
+PED-01278,05/12/2026,Este,María Rojas,Teclado,2,$ 41.20
+PED-01279,2026-02-27,Sur,María Rojas,Mouse,11,$ 24.58
+PED-01280,2026-05-25,Este  ,Carlos Huamán,Mouse,11,$ 24.37
+PED-01281,11/15/2026,Este,Luis Quispe,Teclado,10,$ 40.73
+PED-01282,2026-04-19,Este,Rosa Mamani,Audífonos,1,$ 72.20
+PED-01283,2026-07-15,Norte,Luis Quispe,Monitor,10,$ 210.15
+PED-01284,2026-11-19,Oeste,Rosa Mamani,Audífonos,1,$ 71.50
+PED-01285,2026-09-24,Este,María Rojas,Audífonos,4,$ 67.60
+PED-01286,2026-04-29,Norte,Carlos Huamán,Teclado,6,$ 41.22
+PED-01287,09/16/2026,Este  ,Carlos Huamán,Audífonos,7,$ 66.22
+PED-01288,2026-10-03,Oeste,María Rojas,Monitor,6,$ 202.18
+PED-01289,2026-07-29,Sur  ,Luis Quispe,Laptop,3,$ 913.99
+PED-01290,2026-03-27,Este  ,Luis Quispe,Laptop,1,$ 906.76
+PED-01291,2026-12-20,Norte,Rosa Mamani,Laptop,7,$ 918.72
+PED-01292,2026-03-07,Sur  ,María Rojas,Teclado,10,$ 45.98
+PED-01293,01/24/2026,Este  ,Carlos Huamán,Laptop,12,$ 906.92
+PED-01294,2026-09-02,Sur,Ana Torres,Teclado,10,$ 45.84
+PED-01295,2026-07-14,Sur  ,Ana Torres,Mouse,4,$ 23.99
+PED-01296,2026-01-25,Oeste  ,María Rojas,Teclado,3,$ 49.08
+PED-01297,2026-04-18,Este  ,MARÍA ROJAS,Laptop,3,$ 785.15
+PED-01298,2026-09-07,Sur  ,María Rojas,Teclado,10,$ 47.28
+PED-01299,2026-12-08,Norte,Rosa Mamani,Monitor,3,$ 190.15
+PED-01300,2026-10-04,Sur,Ana Torres,Laptop,6,$ 799.53
+PED-01301,2026-08-07,Sur  ,Ana Torres,Audífonos,12,$ 72.89
+PED-01302,2026-08-16,Oeste  ,LUIS QUISPE,Laptop,5,$ 889.38
+PED-01303,2026-07-01,Sur,Rosa Mamani,Laptop,6,$ 811.94
+PED-01304,2026-12-11,Este,Rosa Mamani,Audífonos,6,$ 65.67
+PED-01305,2026-12-05,Norte,Rosa Mamani,Audífonos,7,$ 75.21
+PED-01306,2026-12-11,Oeste,Luis Quispe,Monitor,12,$ 209.86
+PED-01307,2026-04-12,Norte,ANA TORRES,Monitor,8,$ 212.42
+PED-01308,2026-12-30,Oeste  ,Rosa Mamani,Monitor,4,$ 215.78
+PED-01309,2026-09-29,Sur  ,María Rojas,Mouse,11,$ 24.93
+PED-01310,2026-11-03,Oeste  ,ANA TORRES,Mouse,5,$ 24.60
+PED-01311,2026-06-16,Oeste,María Rojas,Mouse,11,$ 23.07
+PED-01312,2026-12-27,Oeste  ,Luis Quispe,Mouse,1,$ 23.95
+PED-01313,2026-04-21,Oeste,María Rojas,Audífonos,5,$ 72.45
+PED-01314,2026-07-20,Oeste  ,Ana Torres,Mouse,5,$ 24.93
+PED-01315,2026-06-23,Norte  ,Luis Quispe,Monitor,10,$ 225.78
+PED-01316,2026-04-16,Norte  ,Rosa Mamani,Audífonos,1,$ 76.30
+PED-01317,07/14/2026,Este  ,Rosa Mamani,Laptop,2,$ 876.34
+PED-01318,2026-04-18,Sur,Carlos Huamán,Audífonos,12,$ 66.21
+PED-01319,2026-07-11,Sur,Ana Torres,Monitor,1,$ 220.72
+PED-01320,2026-02-22,Oeste,María Rojas,Audífonos,1,$ 66.22
+PED-01321,2026-01-18,Norte  ,Luis Quispe,Monitor,12,$ 225.82
+PED-01322,02/09/2026,Oeste,ROSA MAMANI,Laptop,10,$ 921.23
+PED-01323,2026-10-29,Sur  ,Carlos Huamán,Laptop,9,$ 891.39
+PED-01324,2026-05-21,Norte  ,Rosa Mamani,Teclado,8,$ 43.89
+PED-01325,2026-02-17,Oeste  ,Rosa Mamani,Mouse,9,$ 23.72
+PED-01326,2026-09-12,Este,Rosa Mamani,Laptop,1,$ 832.55
+PED-01327,2026-08-17,Norte  ,Ana Torres,Monitor,2,$ 212.56
+PED-01328,2026-09-08,Norte,Carlos Huamán,Monitor,9,$ 219.37
+PED-01329,04/30/2026,Oeste  ,María Rojas,Audífonos,3,$ 63.51
+PED-01330,2026-11-03,Norte  ,Rosa Mamani,Audífonos,8,$ 70.64
+PED-01331,2026-11-30,Oeste  ,Ana Torres,Teclado,2,$ 44.33
+PED-01332,2026-07-12,Norte,Ana Torres,Laptop,3,$ 798.55
+PED-01333,2026-01-20,Oeste,Rosa Mamani,Laptop,8,$ 788.78
+PED-01334,2026-08-03,Este,María Rojas,Audífonos,12,$ 75.91
+PED-01335,2026-09-25,Este,Rosa Mamani,Teclado,11,$ 42.34
+PED-01336,2026-07-10,Este  ,María Rojas,Audífonos,12,$ 73.08
+PED-01337,2026-03-26,Oeste,Luis Quispe,Monitor,3,$ 208.76
+PED-01338,2026-06-09,Sur,María Rojas,Laptop,2,$ 775.39
+PED-01339,2026-11-01,Este,Ana Torres,Mouse,4,$ 23.87
+PED-01340,2026-10-27,Este  ,Rosa Mamani,Mouse,9,$ 25.71
+PED-01341,2026-02-09,Norte,María Rojas,Monitor,10,$ 193.30
+PED-01342,2026-10-28,Oeste  ,Rosa Mamani,Audífonos,10,$ 66.88
+PED-01343,2026-12-09,Sur,LUIS QUISPE,Audífonos,4,$ 64.28
+PED-01344,2026-03-17,Oeste,Ana Torres,Audífonos,3,$ 70.16
+PED-01345,2026-08-06,Este  ,Ana Torres,Mouse,4,$ 25.30
+PED-01346,2026-07-17,Este  ,María Rojas,Mouse,9,$ 22.89
+PED-01347,2026-04-20,Este,Rosa Mamani,Audífonos,8,$ 69.86
+PED-01348,2026-12-17,Oeste  ,María Rojas,Teclado,8,$ 47.44
+PED-01349,2026-08-06,Sur  ,Ana Torres,Teclado,4,$ 44.48
+PED-01350,04/10/2026,Este  ,MARÍA ROJAS,Audífonos,5,$ 70.04
+PED-01351,2026-11-07,Este  ,María Rojas,Laptop,5,$ 871.30
+PED-01352,2026-01-16,Oeste  ,Carlos Huamán,Audífonos,12,$ 75.25
+PED-01353,02/23/2026,Norte,Luis Quispe,Audífonos,3,$ 64.16
+PED-01354,2026-01-29,Norte  ,ROSA MAMANI,Laptop,5,$ 932.18
+PED-01355,2026-12-02,Norte  ,María Rojas,Monitor,12,$ 196.11
+PED-01356,2026-07-07,Oeste  ,Ana Torres,Audífonos,2,$ 65.70
+PED-01357,2026-03-17,Norte,María Rojas,Audífonos,10,$ 65.78
+PED-01358,2026-07-29,Norte  ,María Rojas,Audífonos,2,$ 67.78
+PED-01359,12/23/2026,Oeste,Ana Torres,Audífonos,3,$ 73.21
+PED-01360,2026-06-12,Norte,Luis Quispe,Monitor,11,$ 204.73
+PED-01361,2026-05-07,Sur,Carlos Huamán,Laptop,12,$ 813.80
+PED-01362,2026-03-13,Oeste,María Rojas,Teclado,4,$ 42.09
+PED-01363,2026-05-13,Este,Rosa Mamani,Teclado,6,$ 43.64
+PED-01364,2026-08-19,Sur,Rosa Mamani,Audífonos,7,$ 65.18
+PED-01365,2026-04-18,Oeste  ,María Rojas,Audífonos,4,$ 67.79
+PED-01366,2026-10-10,Este,Luis Quispe,Audífonos,5,$ 66.06
+PED-01367,2026-01-17,Sur  ,Rosa Mamani,Teclado,6,$ 43.85
+PED-01368,2026-12-04,Norte  ,María Rojas,Mouse,1,$ 23.29
+PED-01369,2026-06-21,Norte,María Rojas,Mouse,3,$ 24.83
+PED-01370,2026-01-12,Oeste  ,Carlos Huamán,Monitor,4,$ 199.61
+PED-01371,2026-11-04,Oeste  ,LUIS QUISPE,Teclado,9,$ 41.47
+PED-01372,2026-05-18,Oeste,Luis Quispe,Mouse,5,$ 26.93
+PED-01373,2026-04-12,Sur,Ana Torres,Audífonos,2,$ 67.33
+PED-01374,2026-06-27,Sur  ,LUIS QUISPE,Monitor,4,$ 226.08
+PED-01375,06/07/2026,Sur,Luis Quispe,Teclado,3,$ 46.66
+PED-01376,2026-01-03,Este,Carlos Huamán,Teclado,12,$ 42.41
+PED-01377,2026-12-09,Oeste,Ana Torres,Mouse,7,$ 23.14
+PED-01378,2026-07-24,Este  ,Rosa Mamani,Monitor,2,$ 203.57
+PED-01379,2026-01-14,Sur,María Rojas,Audífonos,9,$ 74.53
+PED-01380,2026-11-03,Norte,Luis Quispe,Audífonos,1,$ 65.96
+PED-01381,2026-02-17,Sur  ,María Rojas,Mouse,7,$ 25.88
+PED-01382,2026-01-18,Oeste,Rosa Mamani,Mouse,2,$ 24.82
+PED-01383,2026-06-27,Norte  ,Ana Torres,Laptop,3,$ 819.23
+PED-01384,2026-09-17,Oeste,Carlos Huamán,Audífonos,7,$ 73.80
+PED-01385,2026-08-06,Norte  ,Carlos Huamán,Teclado,12,$ 43.52
+PED-01386,2026-07-06,Sur  ,Carlos Huamán,Audífonos,11,$ 64.12
+PED-01387,2026-06-22,Este,Rosa Mamani,Laptop,12,$ 913.27
+PED-01388,2026-01-25,Norte,Carlos Huamán,Mouse,6,$ 22.75
+PED-01389,2026-12-18,Oeste  ,Ana Torres,Audífonos,9,$ 66.74
+PED-01390,2026-07-02,Oeste  ,Ana Torres,Teclado,10,$ 41.51
+PED-01391,2026-09-30,Sur,ANA TORRES,Laptop,3,$ 888.55
+PED-01392,2026-08-09,Este  ,Luis Quispe,Mouse,12,$ 26.60
+PED-01393,08/23/2026,Este  ,ROSA MAMANI,Audífonos,12,$ 71.93
+PED-01394,2026-07-15,Norte  ,María Rojas,Laptop,7,$ 833.13
+PED-01395,2026-05-12,Norte  ,Luis Quispe,Monitor,10,$ 199.96
+PED-01396,2026-11-12,Sur,Carlos Huamán,Teclado,4,$ 47.35
+PED-01397,2026-05-21,Sur  ,Ana Torres,Mouse,10,$ 24.49
+PED-01398,2026-12-14,Norte  ,Carlos Huamán,Monitor,11,$ 194.45
+PED-01399,2026-08-25,Este,Ana Torres,Teclado,12,$ 43.42
+PED-01400,2026-11-10,Oeste  ,María Rojas,Laptop,9,$ 831.14
+PED-01401,2026-01-07,Este  ,Luis Quispe,Audífonos,8,$ 74.96
+PED-01402,2026-04-18,Sur  ,Ana Torres,Mouse,11,$ 26.76
+PED-01403,2026-11-20,Este,Rosa Mamani,Laptop,6,$ 816.69
+PED-01404,2026-08-20,Norte,Luis Quispe,Teclado,10,$ 43.66
+PED-01405,2026-08-01,Norte  ,Carlos Huamán,Mouse,4,$ 24.38
+PED-01406,2026-03-09,Norte,Luis Quispe,Audífonos,2,$ 70.99
+PED-01407,2026-03-23,Oeste  ,Luis Quispe,Monitor,7,$ 226.82
+PED-01408,2026-06-13,Norte  ,Rosa Mamani,Teclado,7,$ 42.53
+PED-01409,2026-09-11,Este  ,Luis Quispe,Mouse,7,$ 23.94
+PED-01410,2026-06-21,Sur,Carlos Huamán,Audífonos,7,$ 68.74
+PED-01411,2026-11-13,Norte  ,María Rojas,Laptop,10,$ 807.49
+PED-01412,2026-11-17,Norte  ,ROSA MAMANI,Audífonos,11,$ 68.45
+PED-01413,2026-04-09,Sur  ,Luis Quispe,Audífonos,3,$ 69.61
+PED-01414,2026-06-15,Norte,Carlos Huamán,Monitor,8,$ 199.29
+PED-01415,2026-08-16,Sur  ,Ana Torres,Audífonos,10,$ 74.73
+PED-01416,2026-05-06,Norte,Carlos Huamán,Monitor,9,$ 230.81
+PED-01417,2026-02-06,Este,abc,Mouse,11,$ 27.45
+PED-01418,2026-08-13,Norte  ,Ana Torres,Laptop,6,$ 832.90
+PED-01419,2026-11-19,Oeste,María Rojas,Audífonos,10,$ 73.55
+PED-01420,2026-03-28,Este,Carlos Huamán,Laptop,4,$ 809.97
+PED-01421,2026-11-25,Oeste  ,María Rojas,Teclado,6,$ 43.16
+PED-01422,2026-06-19,Este  ,Luis Quispe,Mouse,3,$ 25.11
+PED-01423,2026-04-24,Este  ,Luis Quispe,Laptop,10,$ 872.76
+PED-01424,2026-08-14,Sur,María Rojas,Mouse,7,$ 23.79
+PED-01425,2026-01-15,Este,María Rojas,Monitor,6,$ 219.29
+PED-01426,2026-07-27,Sur  ,Rosa Mamani,Audífonos,9,$ 67.40
+PED-01427,2026-07-13,Oeste,Carlos Huamán,Teclado,3,$ 44.86
+PED-01428,2026-01-08,Norte  ,Luis Quispe,Mouse,4,$ 23.25
+PED-01429,2026-03-03,Este  ,Ana Torres,Audífonos,12,$ 74.84
+PED-01430,2026-04-27,Este,Ana Torres,Audífonos,6,$ 70.10
+PED-01431,2026-10-11,Norte,Rosa Mamani,Teclado,4,$ 42.70
+PED-01432,2026-12-20,Sur,Carlos Huamán,Monitor,3,$ 190.69
+PED-01433,2026-05-17,Norte,Ana Torres,Audífonos,3,$ 70.32
+PED-01434,2026-04-17,Oeste  ,ANA TORRES,Laptop,6,$ 899.30
+PED-01435,2026-04-11,Oeste,Ana Torres,Laptop,9,$ 865.19
+PED-01436,2026-09-07,Norte  ,Ana Torres,Audífonos,12,$ 75.41
+PED-01437,2026-10-29,Oeste,Carlos Huamán,Monitor,10,$ 200.37
+PED-01438,2026-06-18,Este  ,Rosa Mamani,Monitor,4,$ 203.33
+PED-01439,2026-09-15,Oeste,Luis Quispe,Audífonos,8,$ 63.09
+PED-01440,2026-08-29,Sur,María Rojas,Audífonos,2,$ 75.95
+PED-01441,2026-06-25,Sur,Luis Quispe,Mouse,4,$ 24.04
+PED-01442,2026-06-13,Oeste,Rosa Mamani,Teclado,4,$ 45.64
+PED-01443,2026-06-15,Oeste,Rosa Mamani,Monitor,11,$ 195.60
+PED-01444,2026-08-31,Oeste  ,María Rojas,Audífonos,8,$ 76.08
+PED-01445,2026-07-09,Este  ,María Rojas,Teclado,8,$ 43.27
+PED-01446,2026-07-21,Norte  ,CARLOS HUAMÁN,Audífonos,6,$ 72.04
+PED-01447,2026-08-22,Norte,María Rojas,Monitor,5,$ 223.97
+PED-01448,2026-06-14,Oeste  ,Luis Quispe,Laptop,4,$ 869.98
+PED-01449,2026-05-21,Sur,Carlos Huamán,Mouse,12,$ 25.46
+PED-01450,2026-12-04,Oeste,Rosa Mamani,Laptop,10,$ 828.75
+PED-01451,2026-01-29,Este  ,María Rojas,Laptop,2,$ 845.21
+PED-01452,2026-06-16,Oeste,Rosa Mamani,Laptop,5,$ 862.59
+PED-01453,2026-02-15,Este  ,María Rojas,Audífonos,12,$ 63.31
+PED-01454,2026-12-25,Este  ,N/A,Laptop,12,$ 915.38
+PED-01455,2026-06-14,Oeste  ,María Rojas,Monitor,5,$ 214.35
+PED-01456,2026-03-13,Oeste  ,Carlos Huamán,Laptop,1,$ 906.38
+PED-01457,2026-09-20,Oeste,María Rojas,Laptop,9,$ 848.64
+PED-01458,2026-06-20,Norte,Ana Torres,Audífonos,9,$ 65.22
+PED-01459,2026-02-14,Oeste,Carlos Huamán,Audífonos,5,$ 69.52
+PED-01460,2026-11-30,Sur  ,Carlos Huamán,Monitor,1,$ 205.86
+PED-01461,2026-01-04,Oeste,MARÍA ROJAS,Teclado,7,$ 41.85
+PED-01462,2026-10-27,Este  ,Luis Quispe,Monitor,10,$ 227.86
+PED-01463,2026-03-20,Sur,Ana Torres,Audífonos,1,$ 70.47
+PED-01464,2026-03-07,Norte  ,Luis Quispe,Laptop,11,$ 800.50
+PED-01465,2026-03-25,Este,Luis Quispe,Teclado,6,$ 40.75
+PED-01466,2026-03-05,Oeste,Luis Quispe,Mouse,7,$ 22.75
+PED-01467,2026-07-24,Oeste,LUIS QUISPE,Mouse,9,$ 27.07
+PED-01468,2026-03-04,Sur,Rosa Mamani,Audífonos,6,$ 73.50
+PED-01469,2026-08-01,Norte  ,Rosa Mamani,Teclado,2,$ 49.00
+PED-01470,2026-01-04,Oeste  ,Ana Torres,Laptop,6,$ 826.27
+PED-01471,2026-02-03,Este,Ana Torres,Teclado,11,$ 46.29
+PED-01472,08/30/2026,Este  ,LUIS QUISPE,Mouse,3,$ 25.32
+PED-01473,2026-09-23,Oeste,LUIS QUISPE,Monitor,12,$ 216.76
+PED-01474,2026-11-13,Sur  ,Rosa Mamani,Teclado,3,$ 47.18
+PED-01475,2026-07-06,Norte,LUIS QUISPE,Monitor,5,$ 205.95
+PED-01476,2026-05-16,Norte,Carlos Huamán,Teclado,1,$ 47.11
+PED-01477,07/28/2026,Oeste,Ana Torres,Monitor,6,$ 226.68
+PED-01478,2026-08-03,Norte  ,Carlos Huamán,Laptop,9,$ 839.87
+PED-01479,11/23/2026,Oeste  ,María Rojas,Audífonos,3,$ 67.52
+PED-01480,2026-07-07,Norte  ,Rosa Mamani,Audífonos,4,$ 64.76
+PED-01481,2026-03-08,Sur,Ana Torres,Audífonos,12,$ 68.65
+PED-01482,2026-02-23,Este,María Rojas,Audífonos,6,$ 72.95
+PED-01483,2026-12-09,Este,María Rojas,Mouse,11,$ 23.23
+PED-01484,2026-07-17,Sur,ANA TORRES,Laptop,4,$ 792.52
+PED-01485,2026-01-06,Oeste  ,Rosa Mamani,Teclado,7,$ 44.57
+PED-01486,2026-08-21,Oeste,Rosa Mamani,Monitor,6,$ 203.16
+PED-01487,2026-05-11,Oeste  ,María Rojas,Monitor,9,$ 200.04
+PED-01488,2026-08-07,Sur,Carlos Huamán,Teclado,2,$ 41.58
+PED-01489,2026-03-06,Este  ,Ana Torres,Teclado,9,$ 42.14
+PED-01490,2026-04-10,Sur,María Rojas,Audífonos,9,$ 71.41
+PED-01491,2026-10-16,Norte  ,Rosa Mamani,Monitor,3,$ 204.73
+PED-01492,2026-12-15,Sur,Rosa Mamani,Laptop,7,$ 910.91
+PED-01493,2026-01-26,Oeste  ,Rosa Mamani,Teclado,7,$ 48.54
+PED-01494,2026-06-14,Este,ROSA MAMANI,Mouse,11,$ 24.06
+PED-01495,2026-11-01,Norte  ,Carlos Huamán,Audífonos,3,$ 73.70
+PED-01496,2026-07-20,Oeste  ,Luis Quispe,Monitor,6,$ 191.96
+PED-01497,2026-03-13,Norte,Luis Quispe,Teclado,11,$ 42.98
+PED-01498,2026-01-06,Este,Rosa Mamani,Teclado,8,$ 42.59
+PED-01499,2026-06-02,Oeste,MARÍA ROJAS,Mouse,,$ 27.25
+PED-01500,2026-07-15,Este,Carlos Huamán,Laptop,10,$ 793.64
+PED-01211,2026-11-24,Este  ,Rosa Mamani,Mouse,3,$ 23.83
+PED-00889,2026-11-07,Norte  ,Ana Torres,Audífonos,6,$ 69.12
+PED-01364,2026-08-19,Sur,Rosa Mamani,Audífonos,7,$ 65.18
+PED-00545,2026-12-24,Oeste  ,Rosa Mamani,Monitor,5,$ 227.17
+PED-00213,05/28/2026,Oeste  ,Rosa Mamani,Audífonos,11,$ 71.55
+PED-01452,2026-06-16,Oeste,Rosa Mamani,Laptop,5,$ 862.59
+PED-01000,2026-03-15,Sur  ,Ana Torres,Teclado,3,$ 47.85
+PED-01149,2026-01-09,Este,Carlos Huamán,Teclado,7,$ 44.19
+PED-01243,2026-11-20,Sur  ,Carlos Huamán,Audífonos,7,$ 64.87
+PED-01159,2026-09-22,Sur,Luis Quispe,Teclado,9,$ 41.57
+PED-00770,2026-09-25,Norte,Carlos Huamán,Mouse,12,$ 25.45
+PED-01063,2026-01-05,Oeste,ROSA MAMANI,Teclado,3,$ 44.20
+PED-01368,2026-12-04,Norte  ,María Rojas,Mouse,1,$ 23.29
+PED-00784,06/16/2026,Oeste  ,Carlos Huamán,Audífonos,10,$ 63.31
+PED-00087,2026-06-06,Norte,Luis Quispe,Mouse,11,$ 23.56
+PED-01233,2026-09-10,Este  ,Ana Torres,Audífonos,8,$ 68.84
+PED-00221,2026-08-30,Norte,Rosa Mamani,Audífonos,6,$ 76.97
+PED-01210,09/12/2026,Oeste  ,Ana Torres,Teclado,4,$ 48.79
+PED-01317,07/14/2026,Este  ,Rosa Mamani,Laptop,2,$ 876.34
+PED-00202,2026-11-11,Sur,Rosa Mamani,Teclado,12,$ 48.62
